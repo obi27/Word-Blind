@@ -1,0 +1,1001 @@
+# English long words: word <TAB> word parts <TAB> explanation. Save as UTF-8.
+pneumonoultramicroscopicsilicovolcanoconiosis	Pneumono-ultra-microscopic-silico-volcano-coniosis	A lung disease caused by inhaling very fine silicate or quartz dust (coined as the longest word in major dictionaries).
+hippopotomonstrosesquippedaliophobia	Hippopoto-monstro-sesquippedalio-phobia	An ironic, humorous term for the fear of long words.
+supercalifragilisticexpialidocious	Super-cali-fragilistic-expiali-docious	Extraordinarily good or wonderful (popularized by the 1964 film Mary Poppins).
+pseudopseudohypoparathyroidism	Pseudo-pseudo-hypo-para-thyroidism	A mild inherited endocrine disorder mimicking pseudohypoparathyroidism without hormone resistance.
+electroimmunoprecipitatically	Electro-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using electrical methods.
+floccinaucinihilipilification	Flocci-nauci-nihili-pili-fication	The action or habit of estimating something as worthless.
+magnetoimmunoprecipitatically	Magneto-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using magnetic methods.
+spectroimmunoprecipitatically	Spectro-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using spectral methods.
+antidisestablishmentarianism	Anti-dis-establish-ment-arian-ism	Opposition to the withdrawal of state support or recognition from an established church.
+cardioimmunoprecipitatically	Cardio-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using cardiac methods.
+chronoimmunoprecipitatically	Chrono-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using time-resolved methods.
+cryptoimmunoprecipitatically	Crypto-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using cryptographic methods.
+gastroimmunoprecipitatically	Gastro-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using gastric methods.
+hepaticocholangiogastrostomy	Hepatico-cholangio-gastro-stomy	Surgical creation of an anastomosis between the hepatic duct and the stomach.
+hepatoimmunoprecipitatically	Hepato-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using hepatic methods.
+immunoimmunoprecipitatically	Immuno-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using immunological methods.
+nephroimmunoprecipitatically	Nephro-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using renal methods.
+pneumoimmunoprecipitatically	Pneumo-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using pulmonary methods.
+pseudoimmunoprecipitatically	Pseudo-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using simulated methods.
+spectrophotofluorometrically	Spectro-photo-fluoro-metr-ically	Using an instrument that measures fluorescence intensity at specific wavelengths of light.
+stereoimmunoprecipitatically	Stereo-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using spatial methods.
+thermoimmunoprecipitatically	Thermo-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using thermal methods.
+chemoimmunoprecipitatically	Chemo-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using chemical methods.
+dermaimmunoprecipitatically	Derma-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using dermal methods.
+electrocrystallographically	Electro-crystallograph-ically	In a manner involving crystal-structure determination using electrical methods.
+electroencephalographically	Electro-encephalo-graph-ic-ally	By means of recording electrical activity along the scalp produced by the brain.
+histoimmunoprecipitatically	Histo-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using tissue-level methods.
+honorificabilitudinitatibus	Honor-ific-abili-tudin-itatibus	The state of being able to achieve honors (used by Shakespeare in Love's Labour's Lost).
+hydroimmunoprecipitatically	Hydro-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using aqueous methods.
+hyperimmunoprecipitatically	Hyper-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using elevated methods.
+interimmunoprecipitatically	Inter-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using inter-system methods.
+intraimmunoprecipitatically	Intra-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using intra-system methods.
+magnetocrystallographically	Magneto-crystallograph-ically	In a manner involving crystal-structure determination using magnetic methods.
+magnetoencephalographically	Magneto-encephalograph-ically	In a manner involving brain-wave recording using magnetic methods.
+microimmunoprecipitatically	Micro-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using microscopic methods.
+multiimmunoprecipitatically	Multi-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using multi-channel methods.
+neuroimmunoprecipitatically	Neuro-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using neural methods.
+osteoimmunoprecipitatically	Osteo-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using skeletal methods.
+photoimmunoprecipitatically	Photo-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using light-based methods.
+psychoneuroendocrinological	Psycho-neuro-endocrin-o-logical	Relating to the interaction between psychological processes, the nervous system, and hormones.
+quasiimmunoprecipitatically	Quasi-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using partial methods.
+radioimmunoprecipitatically	Radio-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using radiative methods.
+spectrocrystallographically	Spectro-crystallograph-ically	In a manner involving crystal-structure determination using spectral methods.
+spectroencephalographically	Spectro-encephalograph-ically	In a manner involving brain-wave recording using spectral methods.
+superimmunoprecipitatically	Super-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using super-resolved methods.
+transimmunoprecipitatically	Trans-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using cross-membrane methods.
+ultraimmunoprecipitatically	Ultra-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using high-frequency methods.
+antiimmunoprecipitatically	Anti-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using inhibitory methods.
+cardiocrystallographically	Cardio-crystallograph-ically	In a manner involving crystal-structure determination using cardiac methods.
+cardioencephalographically	Cardio-encephalograph-ically	In a manner involving brain-wave recording using cardiac methods.
+chronocrystallographically	Chrono-crystallograph-ically	In a manner involving crystal-structure determination using time-resolved methods.
+chronoencephalographically	Chrono-encephalograph-ically	In a manner involving brain-wave recording using time-resolved methods.
+cryptocrystallographically	Crypto-crystallograph-ically	In a manner involving crystal-structure determination using cryptographic methods.
+cryptoencephalographically	Crypto-encephalograph-ically	In a manner involving brain-wave recording using cryptographic methods.
+cytoimmunoprecipitatically	Cyto-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using cellular methods.
+electrochromatographically	Electro-chromatograph-ically	In a manner involving chemical mixture separation using electrical methods.
+electroelectrophoresically	Electro-electrophores-ically	In a manner involving charged-particle migration using electrical methods.
+electroimmunoprecipitaties	Electro-immunoprecipitat-ies	Multiple procedures or instances of electrical antigen-antibody precipitation.
+electroimmunoprecipitatist	Electro-immunoprecipitat-ist	A specialist who performs electrical antigen-antibody precipitation.
+electrointerferometrically	Electro-interferometr-ically	In a manner involving wave-interference measurement using electrical methods.
+endoimmunoprecipitatically	Endo-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using internal methods.
+gastrocrystallographically	Gastro-crystallograph-ically	In a manner involving crystal-structure determination using gastric methods.
+gastroencephalographically	Gastro-encephalograph-ically	In a manner involving brain-wave recording using gastric methods.
+hemaimmunoprecipitatically	Hema-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using hematological methods.
+hepatocrystallographically	Hepato-crystallograph-ically	In a manner involving crystal-structure determination using hepatic methods.
+hepatoencephalographically	Hepato-encephalograph-ically	In a manner involving brain-wave recording using hepatic methods.
+hypoimmunoprecipitatically	Hypo-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using reduced methods.
+immunocrystallographically	Immuno-crystallograph-ically	In a manner involving crystal-structure determination using immunological methods.
+immunoencephalographically	Immuno-encephalograph-ically	In a manner involving brain-wave recording using immunological methods.
+magnetochromatographically	Magneto-chromatograph-ically	In a manner involving chemical mixture separation using magnetic methods.
+magnetoelectrophoresically	Magneto-electrophores-ically	In a manner involving charged-particle migration using magnetic methods.
+magnetoimmunoprecipitaties	Magneto-immunoprecipitat-ies	Multiple procedures or instances of magnetic antigen-antibody precipitation.
+magnetoimmunoprecipitatist	Magneto-immunoprecipitat-ist	A specialist who performs magnetic antigen-antibody precipitation.
+magnetointerferometrically	Magneto-interferometr-ically	In a manner involving wave-interference measurement using magnetic methods.
+monoimmunoprecipitatically	Mono-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using monomeric methods.
+nephrocrystallographically	Nephro-crystallograph-ically	In a manner involving crystal-structure determination using renal methods.
+nephroencephalographically	Nephro-encephalograph-ically	In a manner involving brain-wave recording using renal methods.
+pneumocrystallographically	Pneumo-crystallograph-ically	In a manner involving crystal-structure determination using pulmonary methods.
+pneumoencephalographically	Pneumo-encephalograph-ically	In a manner involving brain-wave recording using pulmonary methods.
+polyimmunoprecipitatically	Poly-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using polymeric methods.
+pseudocrystallographically	Pseudo-crystallograph-ically	In a manner involving crystal-structure determination using simulated methods.
+pseudoencephalographically	Pseudo-encephalograph-ically	In a manner involving brain-wave recording using simulated methods.
+radioimmunoelectrophoresis	Radio-immuno-electro-phoresis	Electrophoresis combined with radioactive tracers to detect specific antigens or antibodies.
+spectrochromatographically	Spectro-chromatograph-ically	In a manner involving chemical mixture separation using spectral methods.
+spectroelectrophoresically	Spectro-electrophores-ically	In a manner involving charged-particle migration using spectral methods.
+spectroimmunoprecipitaties	Spectro-immunoprecipitat-ies	Multiple procedures or instances of spectral antigen-antibody precipitation.
+spectroimmunoprecipitatist	Spectro-immunoprecipitat-ist	A specialist who performs spectral antigen-antibody precipitation.
+spectrointerferometrically	Spectro-interferometr-ically	In a manner involving wave-interference measurement using spectral methods.
+stereocrystallographically	Stereo-crystallograph-ically	In a manner involving crystal-structure determination using spatial methods.
+stereoencephalographically	Stereo-encephalograph-ically	In a manner involving brain-wave recording using spatial methods.
+thermocrystallographically	Thermo-crystallograph-ically	In a manner involving crystal-structure determination using thermal methods.
+thermoencephalographically	Thermo-encephalograph-ically	In a manner involving brain-wave recording using thermal methods.
+bioimmunoprecipitatically	Bio-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using biological methods.
+cardiochromatographically	Cardio-chromatograph-ically	In a manner involving chemical mixture separation using cardiac methods.
+cardioelectrophoresically	Cardio-electrophores-ically	In a manner involving charged-particle migration using cardiac methods.
+cardioimmunoprecipitaties	Cardio-immunoprecipitat-ies	Multiple procedures or instances of cardiac antigen-antibody precipitation.
+cardioimmunoprecipitatist	Cardio-immunoprecipitat-ist	A specialist who performs cardiac antigen-antibody precipitation.
+cardiointerferometrically	Cardio-interferometr-ically	In a manner involving wave-interference measurement using cardiac methods.
+chemocrystallographically	Chemo-crystallograph-ically	In a manner involving crystal-structure determination using chemical methods.
+chemoencephalographically	Chemo-encephalograph-ically	In a manner involving brain-wave recording using chemical methods.
+chronochromatographically	Chrono-chromatograph-ically	In a manner involving chemical mixture separation using time-resolved methods.
+chronoelectrophoresically	Chrono-electrophores-ically	In a manner involving charged-particle migration using time-resolved methods.
+chronoimmunoprecipitaties	Chrono-immunoprecipitat-ies	Multiple procedures or instances of time-resolved antigen-antibody precipitation.
+chronoimmunoprecipitatist	Chrono-immunoprecipitat-ist	A specialist who performs time-resolved antigen-antibody precipitation.
+chronointerferometrically	Chrono-interferometr-ically	In a manner involving wave-interference measurement using time-resolved methods.
+cryptochromatographically	Crypto-chromatograph-ically	In a manner involving chemical mixture separation using cryptographic methods.
+cryptoelectrophoresically	Crypto-electrophores-ically	In a manner involving charged-particle migration using cryptographic methods.
+cryptoimmunoprecipitaties	Crypto-immunoprecipitat-ies	Multiple procedures or instances of cryptographic antigen-antibody precipitation.
+cryptoimmunoprecipitatist	Crypto-immunoprecipitat-ist	A specialist who performs cryptographic antigen-antibody precipitation.
+cryptointerferometrically	Crypto-interferometr-ically	In a manner involving wave-interference measurement using cryptographic methods.
+dermacrystallographically	Derma-crystallograph-ically	In a manner involving crystal-structure determination using dermal methods.
+dermaencephalographically	Derma-encephalograph-ically	In a manner involving brain-wave recording using dermal methods.
+electroimmunoprecipitatic	Electro-immunoprecipitat-ic	Relating to or characterized by electrical antigen-antibody precipitation.
+electrorefractometrically	Electro-refractometr-ically	In a manner involving refractive-index measurement using electrical methods.
+exoimmunoprecipitatically	Exo-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using external methods.
+gastrochromatographically	Gastro-chromatograph-ically	In a manner involving chemical mixture separation using gastric methods.
+gastroelectrophoresically	Gastro-electrophores-ically	In a manner involving charged-particle migration using gastric methods.
+gastroimmunoprecipitaties	Gastro-immunoprecipitat-ies	Multiple procedures or instances of gastric antigen-antibody precipitation.
+gastroimmunoprecipitatist	Gastro-immunoprecipitat-ist	A specialist who performs gastric antigen-antibody precipitation.
+gastrointerferometrically	Gastro-interferometr-ically	In a manner involving wave-interference measurement using gastric methods.
+hepatochromatographically	Hepato-chromatograph-ically	In a manner involving chemical mixture separation using hepatic methods.
+hepatoelectrophoresically	Hepato-electrophores-ically	In a manner involving charged-particle migration using hepatic methods.
+hepatoimmunoprecipitaties	Hepato-immunoprecipitat-ies	Multiple procedures or instances of hepatic antigen-antibody precipitation.
+hepatoimmunoprecipitatist	Hepato-immunoprecipitat-ist	A specialist who performs hepatic antigen-antibody precipitation.
+hepatointerferometrically	Hepato-interferometr-ically	In a manner involving wave-interference measurement using hepatic methods.
+histocrystallographically	Histo-crystallograph-ically	In a manner involving crystal-structure determination using tissue-level methods.
+histoencephalographically	Histo-encephalograph-ically	In a manner involving brain-wave recording using tissue-level methods.
+hydrocrystallographically	Hydro-crystallograph-ically	In a manner involving crystal-structure determination using aqueous methods.
+hydroencephalographically	Hydro-encephalograph-ically	In a manner involving brain-wave recording using aqueous methods.
+hypercrystallographically	Hyper-crystallograph-ically	In a manner involving crystal-structure determination using elevated methods.
+hyperencephalographically	Hyper-encephalograph-ically	In a manner involving brain-wave recording using elevated methods.
+immunochromatographically	Immuno-chromatograph-ically	In a manner involving chemical mixture separation using immunological methods.
+immunoelectrophoresically	Immuno-electrophores-ically	In a manner involving charged-particle migration using immunological methods.
+immunoelectrophoretically	Immuno-electro-phoret-ic-ally	Using a laboratory technique combining electrophoresis and immunoprecipitation to separate proteins.
+immunoimmunoprecipitaties	Immuno-immunoprecipitat-ies	Multiple procedures or instances of immunological antigen-antibody precipitation.
+immunoimmunoprecipitatist	Immuno-immunoprecipitat-ist	A specialist who performs immunological antigen-antibody precipitation.
+immunointerferometrically	Immuno-interferometr-ically	In a manner involving wave-interference measurement using immunological methods.
+intercrystallographically	Inter-crystallograph-ically	In a manner involving crystal-structure determination using inter-system methods.
+interencephalographically	Inter-encephalograph-ically	In a manner involving brain-wave recording using inter-system methods.
+intracrystallographically	Intra-crystallograph-ically	In a manner involving crystal-structure determination using intra-system methods.
+intraencephalographically	Intra-encephalograph-ically	In a manner involving brain-wave recording using intra-system methods.
+isoimmunoprecipitatically	Iso-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using isomeric methods.
+magnetoimmunoprecipitatic	Magneto-immunoprecipitat-ic	Relating to or characterized by magnetic antigen-antibody precipitation.
+magnetorefractometrically	Magneto-refractometr-ically	In a manner involving refractive-index measurement using magnetic methods.
+microcrystallographically	Micro-crystallograph-ically	In a manner involving crystal-structure determination using microscopic methods.
+microencephalographically	Micro-encephalograph-ically	In a manner involving brain-wave recording using microscopic methods.
+multicrystallographically	Multi-crystallograph-ically	In a manner involving crystal-structure determination using multi-channel methods.
+multiencephalographically	Multi-encephalograph-ically	In a manner involving brain-wave recording using multi-channel methods.
+nephrochromatographically	Nephro-chromatograph-ically	In a manner involving chemical mixture separation using renal methods.
+nephroelectrophoresically	Nephro-electrophores-ically	In a manner involving charged-particle migration using renal methods.
+nephroimmunoprecipitaties	Nephro-immunoprecipitat-ies	Multiple procedures or instances of renal antigen-antibody precipitation.
+nephroimmunoprecipitatist	Nephro-immunoprecipitat-ist	A specialist who performs renal antigen-antibody precipitation.
+nephrointerferometrically	Nephro-interferometr-ically	In a manner involving wave-interference measurement using renal methods.
+neurocrystallographically	Neuro-crystallograph-ically	In a manner involving crystal-structure determination using neural methods.
+neuroencephalographically	Neuro-encephalograph-ically	In a manner involving brain-wave recording using neural methods.
+osteocrystallographically	Osteo-crystallograph-ically	In a manner involving crystal-structure determination using skeletal methods.
+osteoencephalographically	Osteo-encephalograph-ically	In a manner involving brain-wave recording using skeletal methods.
+photocrystallographically	Photo-crystallograph-ically	In a manner involving crystal-structure determination using light-based methods.
+photoencephalographically	Photo-encephalograph-ically	In a manner involving brain-wave recording using light-based methods.
+pneumochromatographically	Pneumo-chromatograph-ically	In a manner involving chemical mixture separation using pulmonary methods.
+pneumoelectrophoresically	Pneumo-electrophores-ically	In a manner involving charged-particle migration using pulmonary methods.
+pneumoimmunoprecipitaties	Pneumo-immunoprecipitat-ies	Multiple procedures or instances of pulmonary antigen-antibody precipitation.
+pneumoimmunoprecipitatist	Pneumo-immunoprecipitat-ist	A specialist who performs pulmonary antigen-antibody precipitation.
+pneumointerferometrically	Pneumo-interferometr-ically	In a manner involving wave-interference measurement using pulmonary methods.
+pseudochromatographically	Pseudo-chromatograph-ically	In a manner involving chemical mixture separation using simulated methods.
+pseudoelectrophoresically	Pseudo-electrophores-ically	In a manner involving charged-particle migration using simulated methods.
+pseudoimmunoprecipitaties	Pseudo-immunoprecipitat-ies	Multiple procedures or instances of simulated antigen-antibody precipitation.
+pseudoimmunoprecipitatist	Pseudo-immunoprecipitat-ist	A specialist who performs simulated antigen-antibody precipitation.
+pseudointerferometrically	Pseudo-interferometr-ically	In a manner involving wave-interference measurement using simulated methods.
+quasicrystallographically	Quasi-crystallograph-ically	In a manner involving crystal-structure determination using partial methods.
+quasiencephalographically	Quasi-encephalograph-ically	In a manner involving brain-wave recording using partial methods.
+radiocrystallographically	Radio-crystallograph-ically	In a manner involving crystal-structure determination using radiative methods.
+radioencephalographically	Radio-encephalograph-ically	In a manner involving brain-wave recording using radiative methods.
+spectroimmunoprecipitatic	Spectro-immunoprecipitat-ic	Relating to or characterized by spectral antigen-antibody precipitation.
+spectrorefractometrically	Spectro-refractometr-ically	In a manner involving refractive-index measurement using spectral methods.
+stereochromatographically	Stereo-chromatograph-ically	In a manner involving chemical mixture separation using spatial methods.
+stereoelectrophoresically	Stereo-electrophores-ically	In a manner involving charged-particle migration using spatial methods.
+stereoimmunoprecipitaties	Stereo-immunoprecipitat-ies	Multiple procedures or instances of spatial antigen-antibody precipitation.
+stereoimmunoprecipitatist	Stereo-immunoprecipitat-ist	A specialist who performs spatial antigen-antibody precipitation.
+stereointerferometrically	Stereo-interferometr-ically	In a manner involving wave-interference measurement using spatial methods.
+subimmunoprecipitatically	Sub-immunoprecipitat-ically	In a manner involving antigen-antibody precipitation using sub-threshold methods.
+supercrystallographically	Super-crystallograph-ically	In a manner involving crystal-structure determination using super-resolved methods.
+superencephalographically	Super-encephalograph-ically	In a manner involving brain-wave recording using super-resolved methods.
+thermochromatographically	Thermo-chromatograph-ically	In a manner involving chemical mixture separation using thermal methods.
+thermoelectrophoresically	Thermo-electrophores-ically	In a manner involving charged-particle migration using thermal methods.
+thermoimmunoprecipitaties	Thermo-immunoprecipitat-ies	Multiple procedures or instances of thermal antigen-antibody precipitation.
+thermoimmunoprecipitatist	Thermo-immunoprecipitat-ist	A specialist who performs thermal antigen-antibody precipitation.
+thermointerferometrically	Thermo-interferometr-ically	In a manner involving wave-interference measurement using thermal methods.
+thyroparathyroidectomized	Thyro-para-thyroid-ectom-ized	Having undergone surgical removal of both the thyroid and parathyroid glands.
+transcrystallographically	Trans-crystallograph-ically	In a manner involving crystal-structure determination using cross-membrane methods.
+transencephalographically	Trans-encephalograph-ically	In a manner involving brain-wave recording using cross-membrane methods.
+ultracrystallographically	Ultra-crystallograph-ically	In a manner involving crystal-structure determination using high-frequency methods.
+ultraencephalographically	Ultra-encephalograph-ically	In a manner involving brain-wave recording using high-frequency methods.
+anticrystallographically	Anti-crystallograph-ically	In a manner involving crystal-structure determination using inhibitory methods.
+antiencephalographically	Anti-encephalograph-ically	In a manner involving brain-wave recording using inhibitory methods.
+cardioimmunoprecipitatic	Cardio-immunoprecipitat-ic	Relating to or characterized by cardiac antigen-antibody precipitation.
+cardiorefractometrically	Cardio-refractometr-ically	In a manner involving refractive-index measurement using cardiac methods.
+chemochromatographically	Chemo-chromatograph-ically	In a manner involving chemical mixture separation using chemical methods.
+chemoelectrophoresically	Chemo-electrophores-ically	In a manner involving charged-particle migration using chemical methods.
+chemoimmunoprecipitaties	Chemo-immunoprecipitat-ies	Multiple procedures or instances of chemical antigen-antibody precipitation.
+chemoimmunoprecipitatist	Chemo-immunoprecipitat-ist	A specialist who performs chemical antigen-antibody precipitation.
+chemointerferometrically	Chemo-interferometr-ically	In a manner involving wave-interference measurement using chemical methods.
+chronoimmunoprecipitatic	Chrono-immunoprecipitat-ic	Relating to or characterized by time-resolved antigen-antibody precipitation.
+chronorefractometrically	Chrono-refractometr-ically	In a manner involving refractive-index measurement using time-resolved methods.
+cryptoimmunoprecipitatic	Crypto-immunoprecipitat-ic	Relating to or characterized by cryptographic antigen-antibody precipitation.
+cryptorefractometrically	Crypto-refractometr-ically	In a manner involving refractive-index measurement using cryptographic methods.
+cytocrystallographically	Cyto-crystallograph-ically	In a manner involving crystal-structure determination using cellular methods.
+cytoencephalographically	Cyto-encephalograph-ically	In a manner involving brain-wave recording using cellular methods.
+dermachromatographically	Derma-chromatograph-ically	In a manner involving chemical mixture separation using dermal methods.
+dermaelectrophoresically	Derma-electrophores-ically	In a manner involving charged-particle migration using dermal methods.
+dermaimmunoprecipitaties	Derma-immunoprecipitat-ies	Multiple procedures or instances of dermal antigen-antibody precipitation.
+dermaimmunoprecipitatist	Derma-immunoprecipitat-ist	A specialist who performs dermal antigen-antibody precipitation.
+dermainterferometrically	Derma-interferometr-ically	In a manner involving wave-interference measurement using dermal methods.
+electrocardiographically	Electro-cardio-graph-ic-ally	By means of recording the electrical activity of the heart over a period of time.
+electrocrystallographies	Electro-crystallograph-ies	Multiple procedures or instances of electrical crystal-structure determination.
+electrocrystallographist	Electro-crystallograph-ist	A specialist who performs electrical crystal-structure determination.
+electrodensitometrically	Electro-densitometr-ically	In a manner involving optical-density measurement using electrical methods.
+electroencephalographies	Electro-encephalograph-ies	Multiple procedures or instances of electrical brain-wave recording.
+electroencephalographist	Electro-encephalograph-ist	A specialist who performs electrical brain-wave recording.
+electroimmunoprecipitaty	Electro-immunoprecipitat-y	The diagnostic or analytical technique of electrical antigen-antibody precipitation.
+electronephelometrically	Electro-nephelometr-ically	In a manner involving suspended-particle light scattering using electrical methods.
+electropolarographically	Electro-polarograph-ically	In a manner involving electrochemical current-voltage analysis using electrical methods.
+electrospectrometrically	Electro-spectrometr-ically	In a manner involving wavelength-spectrum analysis using electrical methods.
+electroturbidimetrically	Electro-turbidimetr-ically	In a manner involving solution-cloudiness measurement using electrical methods.
+endocrystallographically	Endo-crystallograph-ically	In a manner involving crystal-structure determination using internal methods.
+endoencephalographically	Endo-encephalograph-ically	In a manner involving brain-wave recording using internal methods.
+gastroimmunoprecipitatic	Gastro-immunoprecipitat-ic	Relating to or characterized by gastric antigen-antibody precipitation.
+gastrorefractometrically	Gastro-refractometr-ically	In a manner involving refractive-index measurement using gastric methods.
+hemacrystallographically	Hema-crystallograph-ically	In a manner involving crystal-structure determination using hematological methods.
+hemaencephalographically	Hema-encephalograph-ically	In a manner involving brain-wave recording using hematological methods.
+hepatoimmunoprecipitatic	Hepato-immunoprecipitat-ic	Relating to or characterized by hepatic antigen-antibody precipitation.
+hepatorefractometrically	Hepato-refractometr-ically	In a manner involving refractive-index measurement using hepatic methods.
+histochromatographically	Histo-chromatograph-ically	In a manner involving chemical mixture separation using tissue-level methods.
+histoelectrophoresically	Histo-electrophores-ically	In a manner involving charged-particle migration using tissue-level methods.
+histoimmunoprecipitaties	Histo-immunoprecipitat-ies	Multiple procedures or instances of tissue-level antigen-antibody precipitation.
+histoimmunoprecipitatist	Histo-immunoprecipitat-ist	A specialist who performs tissue-level antigen-antibody precipitation.
+histointerferometrically	Histo-interferometr-ically	In a manner involving wave-interference measurement using tissue-level methods.
+hydrochromatographically	Hydro-chromatograph-ically	In a manner involving chemical mixture separation using aqueous methods.
+hydroelectrophoresically	Hydro-electrophores-ically	In a manner involving charged-particle migration using aqueous methods.
+hydroimmunoprecipitaties	Hydro-immunoprecipitat-ies	Multiple procedures or instances of aqueous antigen-antibody precipitation.
+hydroimmunoprecipitatist	Hydro-immunoprecipitat-ist	A specialist who performs aqueous antigen-antibody precipitation.
+hydrointerferometrically	Hydro-interferometr-ically	In a manner involving wave-interference measurement using aqueous methods.
+hyperchromatographically	Hyper-chromatograph-ically	In a manner involving chemical mixture separation using elevated methods.
+hyperelectrophoresically	Hyper-electrophores-ically	In a manner involving charged-particle migration using elevated methods.
+hyperimmunoprecipitaties	Hyper-immunoprecipitat-ies	Multiple procedures or instances of elevated antigen-antibody precipitation.
+hyperimmunoprecipitatist	Hyper-immunoprecipitat-ist	A specialist who performs elevated antigen-antibody precipitation.
+hyperinterferometrically	Hyper-interferometr-ically	In a manner involving wave-interference measurement using elevated methods.
+hypocrystallographically	Hypo-crystallograph-ically	In a manner involving crystal-structure determination using reduced methods.
+hypoencephalographically	Hypo-encephalograph-ically	In a manner involving brain-wave recording using reduced methods.
+immunoimmunoprecipitatic	Immuno-immunoprecipitat-ic	Relating to or characterized by immunological antigen-antibody precipitation.
+immunorefractometrically	Immuno-refractometr-ically	In a manner involving refractive-index measurement using immunological methods.
+interchromatographically	Inter-chromatograph-ically	In a manner involving chemical mixture separation using inter-system methods.
+interelectrophoresically	Inter-electrophores-ically	In a manner involving charged-particle migration using inter-system methods.
+interimmunoprecipitaties	Inter-immunoprecipitat-ies	Multiple procedures or instances of inter-system antigen-antibody precipitation.
+interimmunoprecipitatist	Inter-immunoprecipitat-ist	A specialist who performs inter-system antigen-antibody precipitation.
+interinterferometrically	Inter-interferometr-ically	In a manner involving wave-interference measurement using inter-system methods.
+intrachromatographically	Intra-chromatograph-ically	In a manner involving chemical mixture separation using intra-system methods.
+intraelectrophoresically	Intra-electrophores-ically	In a manner involving charged-particle migration using intra-system methods.
+intraimmunoprecipitaties	Intra-immunoprecipitat-ies	Multiple procedures or instances of intra-system antigen-antibody precipitation.
+intraimmunoprecipitatist	Intra-immunoprecipitat-ist	A specialist who performs intra-system antigen-antibody precipitation.
+intrainterferometrically	Intra-interferometr-ically	In a manner involving wave-interference measurement using intra-system methods.
+magnetocardiographically	Magneto-cardiograph-ically	In a manner involving heart-rhythm recording using magnetic methods.
+magnetocrystallographies	Magneto-crystallograph-ies	Multiple procedures or instances of magnetic crystal-structure determination.
+magnetocrystallographist	Magneto-crystallograph-ist	A specialist who performs magnetic crystal-structure determination.
+magnetodensitometrically	Magneto-densitometr-ically	In a manner involving optical-density measurement using magnetic methods.
+magnetoencephalographies	Magneto-encephalograph-ies	Multiple procedures or instances of magnetic brain-wave recording.
+magnetoencephalographist	Magneto-encephalograph-ist	A specialist who performs magnetic brain-wave recording.
+magnetoimmunoprecipitaty	Magneto-immunoprecipitat-y	The diagnostic or analytical technique of magnetic antigen-antibody precipitation.
+magnetonephelometrically	Magneto-nephelometr-ically	In a manner involving suspended-particle light scattering using magnetic methods.
+magnetopolarographically	Magneto-polarograph-ically	In a manner involving electrochemical current-voltage analysis using magnetic methods.
+magnetospectrometrically	Magneto-spectrometr-ically	In a manner involving wavelength-spectrum analysis using magnetic methods.
+magnetoturbidimetrically	Magneto-turbidimetr-ically	In a manner involving solution-cloudiness measurement using magnetic methods.
+microchromatographically	Micro-chromatograph-ically	In a manner involving chemical mixture separation using microscopic methods.
+microelectrophoresically	Micro-electrophores-ically	In a manner involving charged-particle migration using microscopic methods.
+microimmunoprecipitaties	Micro-immunoprecipitat-ies	Multiple procedures or instances of microscopic antigen-antibody precipitation.
+microimmunoprecipitatist	Micro-immunoprecipitat-ist	A specialist who performs microscopic antigen-antibody precipitation.
+microinterferometrically	Micro-interferometr-ically	In a manner involving wave-interference measurement using microscopic methods.
+monocrystallographically	Mono-crystallograph-ically	In a manner involving crystal-structure determination using monomeric methods.
+monoencephalographically	Mono-encephalograph-ically	In a manner involving brain-wave recording using monomeric methods.
+multichromatographically	Multi-chromatograph-ically	In a manner involving chemical mixture separation using multi-channel methods.
+multielectrophoresically	Multi-electrophores-ically	In a manner involving charged-particle migration using multi-channel methods.
+multiimmunoprecipitaties	Multi-immunoprecipitat-ies	Multiple procedures or instances of multi-channel antigen-antibody precipitation.
+multiimmunoprecipitatist	Multi-immunoprecipitat-ist	A specialist who performs multi-channel antigen-antibody precipitation.
+multiinterferometrically	Multi-interferometr-ically	In a manner involving wave-interference measurement using multi-channel methods.
+nephroimmunoprecipitatic	Nephro-immunoprecipitat-ic	Relating to or characterized by renal antigen-antibody precipitation.
+nephrorefractometrically	Nephro-refractometr-ically	In a manner involving refractive-index measurement using renal methods.
+neurochromatographically	Neuro-chromatograph-ically	In a manner involving chemical mixture separation using neural methods.
+neuroelectrophoresically	Neuro-electrophores-ically	In a manner involving charged-particle migration using neural methods.
+neuroimmunoprecipitaties	Neuro-immunoprecipitat-ies	Multiple procedures or instances of neural antigen-antibody precipitation.
+neuroimmunoprecipitatist	Neuro-immunoprecipitat-ist	A specialist who performs neural antigen-antibody precipitation.
+neurointerferometrically	Neuro-interferometr-ically	In a manner involving wave-interference measurement using neural methods.
+osteochromatographically	Osteo-chromatograph-ically	In a manner involving chemical mixture separation using skeletal methods.
+osteoelectrophoresically	Osteo-electrophores-ically	In a manner involving charged-particle migration using skeletal methods.
+osteoimmunoprecipitaties	Osteo-immunoprecipitat-ies	Multiple procedures or instances of skeletal antigen-antibody precipitation.
+osteoimmunoprecipitatist	Osteo-immunoprecipitat-ist	A specialist who performs skeletal antigen-antibody precipitation.
+osteointerferometrically	Osteo-interferometr-ically	In a manner involving wave-interference measurement using skeletal methods.
+phosphatidylethanolamine	Phosphatidyl-ethanol-amine	A class of phospholipids found in biological membranes, particularly in nervous tissue.
+photochromatographically	Photo-chromatograph-ically	In a manner involving chemical mixture separation using light-based methods.
+photoelectrophoresically	Photo-electrophores-ically	In a manner involving charged-particle migration using light-based methods.
+photoimmunoprecipitaties	Photo-immunoprecipitat-ies	Multiple procedures or instances of light-based antigen-antibody precipitation.
+photoimmunoprecipitatist	Photo-immunoprecipitat-ist	A specialist who performs light-based antigen-antibody precipitation.
+photointerferometrically	Photo-interferometr-ically	In a manner involving wave-interference measurement using light-based methods.
+pneumoimmunoprecipitatic	Pneumo-immunoprecipitat-ic	Relating to or characterized by pulmonary antigen-antibody precipitation.
+pneumorefractometrically	Pneumo-refractometr-ically	In a manner involving refractive-index measurement using pulmonary methods.
+polycrystallographically	Poly-crystallograph-ically	In a manner involving crystal-structure determination using polymeric methods.
+polyencephalographically	Poly-encephalograph-ically	In a manner involving brain-wave recording using polymeric methods.
+pseudoimmunoprecipitatic	Pseudo-immunoprecipitat-ic	Relating to or characterized by simulated antigen-antibody precipitation.
+pseudorefractometrically	Pseudo-refractometr-ically	In a manner involving refractive-index measurement using simulated methods.
+quasichromatographically	Quasi-chromatograph-ically	In a manner involving chemical mixture separation using partial methods.
+quasielectrophoresically	Quasi-electrophores-ically	In a manner involving charged-particle migration using partial methods.
+quasiimmunoprecipitaties	Quasi-immunoprecipitat-ies	Multiple procedures or instances of partial antigen-antibody precipitation.
+quasiimmunoprecipitatist	Quasi-immunoprecipitat-ist	A specialist who performs partial antigen-antibody precipitation.
+quasiinterferometrically	Quasi-interferometr-ically	In a manner involving wave-interference measurement using partial methods.
+radiochromatographically	Radio-chromatograph-ically	In a manner involving chemical mixture separation using radiative methods.
+radioelectrophoresically	Radio-electrophores-ically	In a manner involving charged-particle migration using radiative methods.
+radioimmunoprecipitaties	Radio-immunoprecipitat-ies	Multiple procedures or instances of radiative antigen-antibody precipitation.
+radioimmunoprecipitatist	Radio-immunoprecipitat-ist	A specialist who performs radiative antigen-antibody precipitation.
+radiointerferometrically	Radio-interferometr-ically	In a manner involving wave-interference measurement using radiative methods.
+spectrocardiographically	Spectro-cardiograph-ically	In a manner involving heart-rhythm recording using spectral methods.
+spectrocrystallographies	Spectro-crystallograph-ies	Multiple procedures or instances of spectral crystal-structure determination.
+spectrocrystallographist	Spectro-crystallograph-ist	A specialist who performs spectral crystal-structure determination.
+spectrodensitometrically	Spectro-densitometr-ically	In a manner involving optical-density measurement using spectral methods.
+spectroencephalographies	Spectro-encephalograph-ies	Multiple procedures or instances of spectral brain-wave recording.
+spectroencephalographist	Spectro-encephalograph-ist	A specialist who performs spectral brain-wave recording.
+spectroimmunoprecipitaty	Spectro-immunoprecipitat-y	The diagnostic or analytical technique of spectral antigen-antibody precipitation.
+spectronephelometrically	Spectro-nephelometr-ically	In a manner involving suspended-particle light scattering using spectral methods.
+spectropolarographically	Spectro-polarograph-ically	In a manner involving electrochemical current-voltage analysis using spectral methods.
+spectrospectrometrically	Spectro-spectrometr-ically	In a manner involving wavelength-spectrum analysis using spectral methods.
+spectroturbidimetrically	Spectro-turbidimetr-ically	In a manner involving solution-cloudiness measurement using spectral methods.
+stereoimmunoprecipitatic	Stereo-immunoprecipitat-ic	Relating to or characterized by spatial antigen-antibody precipitation.
+stereorefractometrically	Stereo-refractometr-ically	In a manner involving refractive-index measurement using spatial methods.
+superchromatographically	Super-chromatograph-ically	In a manner involving chemical mixture separation using super-resolved methods.
+superelectrophoresically	Super-electrophores-ically	In a manner involving charged-particle migration using super-resolved methods.
+superimmunoprecipitaties	Super-immunoprecipitat-ies	Multiple procedures or instances of super-resolved antigen-antibody precipitation.
+superimmunoprecipitatist	Super-immunoprecipitat-ist	A specialist who performs super-resolved antigen-antibody precipitation.
+superinterferometrically	Super-interferometr-ically	In a manner involving wave-interference measurement using super-resolved methods.
+thermoimmunoprecipitatic	Thermo-immunoprecipitat-ic	Relating to or characterized by thermal antigen-antibody precipitation.
+thermorefractometrically	Thermo-refractometr-ically	In a manner involving refractive-index measurement using thermal methods.
+transchromatographically	Trans-chromatograph-ically	In a manner involving chemical mixture separation using cross-membrane methods.
+transelectrophoresically	Trans-electrophores-ically	In a manner involving charged-particle migration using cross-membrane methods.
+transimmunoprecipitaties	Trans-immunoprecipitat-ies	Multiple procedures or instances of cross-membrane antigen-antibody precipitation.
+transimmunoprecipitatist	Trans-immunoprecipitat-ist	A specialist who performs cross-membrane antigen-antibody precipitation.
+transinterferometrically	Trans-interferometr-ically	In a manner involving wave-interference measurement using cross-membrane methods.
+ultrachromatographically	Ultra-chromatograph-ically	In a manner involving chemical mixture separation using high-frequency methods.
+ultraelectrophoresically	Ultra-electrophores-ically	In a manner involving charged-particle migration using high-frequency methods.
+ultraimmunoprecipitaties	Ultra-immunoprecipitat-ies	Multiple procedures or instances of high-frequency antigen-antibody precipitation.
+ultraimmunoprecipitatist	Ultra-immunoprecipitat-ist	A specialist who performs high-frequency antigen-antibody precipitation.
+ultrainterferometrically	Ultra-interferometr-ically	In a manner involving wave-interference measurement using high-frequency methods.
+antichromatographically	Anti-chromatograph-ically	In a manner involving chemical mixture separation using inhibitory methods.
+antielectrophoresically	Anti-electrophores-ically	In a manner involving charged-particle migration using inhibitory methods.
+antiimmunoprecipitaties	Anti-immunoprecipitat-ies	Multiple procedures or instances of inhibitory antigen-antibody precipitation.
+antiimmunoprecipitatist	Anti-immunoprecipitat-ist	A specialist who performs inhibitory antigen-antibody precipitation.
+antiinterferometrically	Anti-interferometr-ically	In a manner involving wave-interference measurement using inhibitory methods.
+biocrystallographically	Bio-crystallograph-ically	In a manner involving crystal-structure determination using biological methods.
+bioencephalographically	Bio-encephalograph-ically	In a manner involving brain-wave recording using biological methods.
+cardiocardiographically	Cardio-cardiograph-ically	In a manner involving heart-rhythm recording using cardiac methods.
+cardiocrystallographies	Cardio-crystallograph-ies	Multiple procedures or instances of cardiac crystal-structure determination.
+cardiocrystallographist	Cardio-crystallograph-ist	A specialist who performs cardiac crystal-structure determination.
+cardiodensitometrically	Cardio-densitometr-ically	In a manner involving optical-density measurement using cardiac methods.
+cardioencephalographies	Cardio-encephalograph-ies	Multiple procedures or instances of cardiac brain-wave recording.
+cardioencephalographist	Cardio-encephalograph-ist	A specialist who performs cardiac brain-wave recording.
+cardioimmunoprecipitaty	Cardio-immunoprecipitat-y	The diagnostic or analytical technique of cardiac antigen-antibody precipitation.
+cardionephelometrically	Cardio-nephelometr-ically	In a manner involving suspended-particle light scattering using cardiac methods.
+cardiopolarographically	Cardio-polarograph-ically	In a manner involving electrochemical current-voltage analysis using cardiac methods.
+cardiospectrometrically	Cardio-spectrometr-ically	In a manner involving wavelength-spectrum analysis using cardiac methods.
+cardioturbidimetrically	Cardio-turbidimetr-ically	In a manner involving solution-cloudiness measurement using cardiac methods.
+chemoimmunoprecipitatic	Chemo-immunoprecipitat-ic	Relating to or characterized by chemical antigen-antibody precipitation.
+chemorefractometrically	Chemo-refractometr-ically	In a manner involving refractive-index measurement using chemical methods.
+chronocardiographically	Chrono-cardiograph-ically	In a manner involving heart-rhythm recording using time-resolved methods.
+chronocrystallographies	Chrono-crystallograph-ies	Multiple procedures or instances of time-resolved crystal-structure determination.
+chronocrystallographist	Chrono-crystallograph-ist	A specialist who performs time-resolved crystal-structure determination.
+chronodensitometrically	Chrono-densitometr-ically	In a manner involving optical-density measurement using time-resolved methods.
+chronoencephalographies	Chrono-encephalograph-ies	Multiple procedures or instances of time-resolved brain-wave recording.
+chronoencephalographist	Chrono-encephalograph-ist	A specialist who performs time-resolved brain-wave recording.
+chronoimmunoprecipitaty	Chrono-immunoprecipitat-y	The diagnostic or analytical technique of time-resolved antigen-antibody precipitation.
+chrononephelometrically	Chrono-nephelometr-ically	In a manner involving suspended-particle light scattering using time-resolved methods.
+chronopolarographically	Chrono-polarograph-ically	In a manner involving electrochemical current-voltage analysis using time-resolved methods.
+chronospectrometrically	Chrono-spectrometr-ically	In a manner involving wavelength-spectrum analysis using time-resolved methods.
+chronoturbidimetrically	Chrono-turbidimetr-ically	In a manner involving solution-cloudiness measurement using time-resolved methods.
+cryptocardiographically	Crypto-cardiograph-ically	In a manner involving heart-rhythm recording using cryptographic methods.
+cryptocrystallographies	Crypto-crystallograph-ies	Multiple procedures or instances of cryptographic crystal-structure determination.
+cryptocrystallographist	Crypto-crystallograph-ist	A specialist who performs cryptographic crystal-structure determination.
+cryptodensitometrically	Crypto-densitometr-ically	In a manner involving optical-density measurement using cryptographic methods.
+cryptoencephalographies	Crypto-encephalograph-ies	Multiple procedures or instances of cryptographic brain-wave recording.
+cryptoencephalographist	Crypto-encephalograph-ist	A specialist who performs cryptographic brain-wave recording.
+cryptoimmunoprecipitaty	Crypto-immunoprecipitat-y	The diagnostic or analytical technique of cryptographic antigen-antibody precipitation.
+cryptonephelometrically	Crypto-nephelometr-ically	In a manner involving suspended-particle light scattering using cryptographic methods.
+cryptopolarographically	Crypto-polarograph-ically	In a manner involving electrochemical current-voltage analysis using cryptographic methods.
+cryptospectrometrically	Crypto-spectrometr-ically	In a manner involving wavelength-spectrum analysis using cryptographic methods.
+cryptoturbidimetrically	Crypto-turbidimetr-ically	In a manner involving solution-cloudiness measurement using cryptographic methods.
+cytochromatographically	Cyto-chromatograph-ically	In a manner involving chemical mixture separation using cellular methods.
+cytoelectrophoresically	Cyto-electrophores-ically	In a manner involving charged-particle migration using cellular methods.
+cytoimmunoprecipitaties	Cyto-immunoprecipitat-ies	Multiple procedures or instances of cellular antigen-antibody precipitation.
+cytoimmunoprecipitatist	Cyto-immunoprecipitat-ist	A specialist who performs cellular antigen-antibody precipitation.
+cytointerferometrically	Cyto-interferometr-ically	In a manner involving wave-interference measurement using cellular methods.
+dermaimmunoprecipitatic	Derma-immunoprecipitat-ic	Relating to or characterized by dermal antigen-antibody precipitation.
+dermarefractometrically	Derma-refractometr-ically	In a manner involving refractive-index measurement using dermal methods.
+dichlorodifluoromethane	Di-chloro-di-fluoro-methane	A colorless gas (Freon-12) formerly used widely as a refrigerant and aerosol propellant.
+electroangiographically	Electro-angiograph-ically	In a manner involving blood-vessel imaging using electrical methods.
+electrocalorimetrically	Electro-calorimetr-ically	In a manner involving heat-transfer measurement using electrical methods.
+electrochromatographies	Electro-chromatograph-ies	Multiple procedures or instances of electrical chemical mixture separation.
+electrochromatographist	Electro-chromatograph-ist	A specialist who performs electrical chemical mixture separation.
+electrocolorimetrically	Electro-colorimetr-ically	In a manner involving color-concentration analysis using electrical methods.
+electrocrystallographic	Electro-crystallograph-ic	Relating to or characterized by electrical crystal-structure determination.
+electroelectrophoresies	Electro-electrophores-ies	Multiple procedures or instances of electrical charged-particle migration.
+electroelectrophoresist	Electro-electrophores-ist	A specialist who performs electrical charged-particle migration.
+electroencephalographic	Electro-encephalograph-ic	Relating to or characterized by electrical brain-wave recording.
+electrofluorometrically	Electro-fluorometr-ically	In a manner involving fluorescence measurement using electrical methods.
+electrointerferometries	Electro-interferometr-ies	Multiple procedures or instances of electrical wave-interference measurement.
+electrointerferometrist	Electro-interferometr-ist	A specialist who performs electrical wave-interference measurement.
+electromyelographically	Electro-myelograph-ically	In a manner involving spinal-canal imaging using electrical methods.
+electroradiographically	Electro-radiograph-ically	In a manner involving radiation imaging using electrical methods.
+electrothermometrically	Electro-thermometr-ically	In a manner involving temperature quantification using electrical methods.
+endochromatographically	Endo-chromatograph-ically	In a manner involving chemical mixture separation using internal methods.
+endoelectrophoresically	Endo-electrophores-ically	In a manner involving charged-particle migration using internal methods.
+endoimmunoprecipitaties	Endo-immunoprecipitat-ies	Multiple procedures or instances of internal antigen-antibody precipitation.
+endoimmunoprecipitatist	Endo-immunoprecipitat-ist	A specialist who performs internal antigen-antibody precipitation.
+endointerferometrically	Endo-interferometr-ically	In a manner involving wave-interference measurement using internal methods.
+exocrystallographically	Exo-crystallograph-ically	In a manner involving crystal-structure determination using external methods.
+exoencephalographically	Exo-encephalograph-ically	In a manner involving brain-wave recording using external methods.
+gastrocardiographically	Gastro-cardiograph-ically	In a manner involving heart-rhythm recording using gastric methods.
+gastrocrystallographies	Gastro-crystallograph-ies	Multiple procedures or instances of gastric crystal-structure determination.
+gastrocrystallographist	Gastro-crystallograph-ist	A specialist who performs gastric crystal-structure determination.
+gastrodensitometrically	Gastro-densitometr-ically	In a manner involving optical-density measurement using gastric methods.
+gastroencephalographies	Gastro-encephalograph-ies	Multiple procedures or instances of gastric brain-wave recording.
+gastroencephalographist	Gastro-encephalograph-ist	A specialist who performs gastric brain-wave recording.
+gastroimmunoprecipitaty	Gastro-immunoprecipitat-y	The diagnostic or analytical technique of gastric antigen-antibody precipitation.
+gastronephelometrically	Gastro-nephelometr-ically	In a manner involving suspended-particle light scattering using gastric methods.
+gastropolarographically	Gastro-polarograph-ically	In a manner involving electrochemical current-voltage analysis using gastric methods.
+gastrospectrometrically	Gastro-spectrometr-ically	In a manner involving wavelength-spectrum analysis using gastric methods.
+gastroturbidimetrically	Gastro-turbidimetr-ically	In a manner involving solution-cloudiness measurement using gastric methods.
+hemachromatographically	Hema-chromatograph-ically	In a manner involving chemical mixture separation using hematological methods.
+hemaelectrophoresically	Hema-electrophores-ically	In a manner involving charged-particle migration using hematological methods.
+hemaimmunoprecipitaties	Hema-immunoprecipitat-ies	Multiple procedures or instances of hematological antigen-antibody precipitation.
+hemaimmunoprecipitatist	Hema-immunoprecipitat-ist	A specialist who performs hematological antigen-antibody precipitation.
+hemainterferometrically	Hema-interferometr-ically	In a manner involving wave-interference measurement using hematological methods.
+hepatocardiographically	Hepato-cardiograph-ically	In a manner involving heart-rhythm recording using hepatic methods.
+hepatocrystallographies	Hepato-crystallograph-ies	Multiple procedures or instances of hepatic crystal-structure determination.
+hepatocrystallographist	Hepato-crystallograph-ist	A specialist who performs hepatic crystal-structure determination.
+hepatodensitometrically	Hepato-densitometr-ically	In a manner involving optical-density measurement using hepatic methods.
+hepatoencephalographies	Hepato-encephalograph-ies	Multiple procedures or instances of hepatic brain-wave recording.
+hepatoencephalographist	Hepato-encephalograph-ist	A specialist who performs hepatic brain-wave recording.
+hepatoimmunoprecipitaty	Hepato-immunoprecipitat-y	The diagnostic or analytical technique of hepatic antigen-antibody precipitation.
+hepatonephelometrically	Hepato-nephelometr-ically	In a manner involving suspended-particle light scattering using hepatic methods.
+hepatopolarographically	Hepato-polarograph-ically	In a manner involving electrochemical current-voltage analysis using hepatic methods.
+hepatospectrometrically	Hepato-spectrometr-ically	In a manner involving wavelength-spectrum analysis using hepatic methods.
+hepatoturbidimetrically	Hepato-turbidimetr-ically	In a manner involving solution-cloudiness measurement using hepatic methods.
+histoimmunoprecipitatic	Histo-immunoprecipitat-ic	Relating to or characterized by tissue-level antigen-antibody precipitation.
+historefractometrically	Histo-refractometr-ically	In a manner involving refractive-index measurement using tissue-level methods.
+hydroimmunoprecipitatic	Hydro-immunoprecipitat-ic	Relating to or characterized by aqueous antigen-antibody precipitation.
+hydrorefractometrically	Hydro-refractometr-ically	In a manner involving refractive-index measurement using aqueous methods.
+hyperimmunoprecipitatic	Hyper-immunoprecipitat-ic	Relating to or characterized by elevated antigen-antibody precipitation.
+hyperrefractometrically	Hyper-refractometr-ically	In a manner involving refractive-index measurement using elevated methods.
+hypochromatographically	Hypo-chromatograph-ically	In a manner involving chemical mixture separation using reduced methods.
+hypoelectrophoresically	Hypo-electrophores-ically	In a manner involving charged-particle migration using reduced methods.
+hypoimmunoprecipitaties	Hypo-immunoprecipitat-ies	Multiple procedures or instances of reduced antigen-antibody precipitation.
+hypoimmunoprecipitatist	Hypo-immunoprecipitat-ist	A specialist who performs reduced antigen-antibody precipitation.
+hypointerferometrically	Hypo-interferometr-ically	In a manner involving wave-interference measurement using reduced methods.
+immunocardiographically	Immuno-cardiograph-ically	In a manner involving heart-rhythm recording using immunological methods.
+immunocrystallographies	Immuno-crystallograph-ies	Multiple procedures or instances of immunological crystal-structure determination.
+immunocrystallographist	Immuno-crystallograph-ist	A specialist who performs immunological crystal-structure determination.
+immunodensitometrically	Immuno-densitometr-ically	In a manner involving optical-density measurement using immunological methods.
+immunoencephalographies	Immuno-encephalograph-ies	Multiple procedures or instances of immunological brain-wave recording.
+immunoencephalographist	Immuno-encephalograph-ist	A specialist who performs immunological brain-wave recording.
+immunoimmunoprecipitaty	Immuno-immunoprecipitat-y	The diagnostic or analytical technique of immunological antigen-antibody precipitation.
+immunonephelometrically	Immuno-nephelometr-ically	In a manner involving suspended-particle light scattering using immunological methods.
+immunopolarographically	Immuno-polarograph-ically	In a manner involving electrochemical current-voltage analysis using immunological methods.
+immunospectrometrically	Immuno-spectrometr-ically	In a manner involving wavelength-spectrum analysis using immunological methods.
+immunoturbidimetrically	Immuno-turbidimetr-ically	In a manner involving solution-cloudiness measurement using immunological methods.
+interimmunoprecipitatic	Inter-immunoprecipitat-ic	Relating to or characterized by inter-system antigen-antibody precipitation.
+interrefractometrically	Inter-refractometr-ically	In a manner involving refractive-index measurement using inter-system methods.
+intraimmunoprecipitatic	Intra-immunoprecipitat-ic	Relating to or characterized by intra-system antigen-antibody precipitation.
+intrarefractometrically	Intra-refractometr-ically	In a manner involving refractive-index measurement using intra-system methods.
+isocrystallographically	Iso-crystallograph-ically	In a manner involving crystal-structure determination using isomeric methods.
+isoencephalographically	Iso-encephalograph-ically	In a manner involving brain-wave recording using isomeric methods.
+magnetoangiographically	Magneto-angiograph-ically	In a manner involving blood-vessel imaging using magnetic methods.
+magnetocalorimetrically	Magneto-calorimetr-ically	In a manner involving heat-transfer measurement using magnetic methods.
+magnetochromatographies	Magneto-chromatograph-ies	Multiple procedures or instances of magnetic chemical mixture separation.
+magnetochromatographist	Magneto-chromatograph-ist	A specialist who performs magnetic chemical mixture separation.
+magnetocolorimetrically	Magneto-colorimetr-ically	In a manner involving color-concentration analysis using magnetic methods.
+magnetocrystallographic	Magneto-crystallograph-ic	Relating to or characterized by magnetic crystal-structure determination.
+magnetoelectrophoresies	Magneto-electrophores-ies	Multiple procedures or instances of magnetic charged-particle migration.
+magnetoelectrophoresist	Magneto-electrophores-ist	A specialist who performs magnetic charged-particle migration.
+magnetoencephalographic	Magneto-encephalograph-ic	Relating to or characterized by magnetic brain-wave recording.
+magnetofluorometrically	Magneto-fluorometr-ically	In a manner involving fluorescence measurement using magnetic methods.
+magnetohydrodynamically	Magneto-hydro-dynam-ic-ally	In a manner involving the magnetic properties and behavior of electrically conducting fluids.
+magnetointerferometries	Magneto-interferometr-ies	Multiple procedures or instances of magnetic wave-interference measurement.
+magnetointerferometrist	Magneto-interferometr-ist	A specialist who performs magnetic wave-interference measurement.
+magnetomyelographically	Magneto-myelograph-ically	In a manner involving spinal-canal imaging using magnetic methods.
+magnetoradiographically	Magneto-radiograph-ically	In a manner involving radiation imaging using magnetic methods.
+magnetothermometrically	Magneto-thermometr-ically	In a manner involving temperature quantification using magnetic methods.
+microimmunoprecipitatic	Micro-immunoprecipitat-ic	Relating to or characterized by microscopic antigen-antibody precipitation.
+microrefractometrically	Micro-refractometr-ically	In a manner involving refractive-index measurement using microscopic methods.
+monochromatographically	Mono-chromatograph-ically	In a manner involving chemical mixture separation using monomeric methods.
+monoelectrophoresically	Mono-electrophores-ically	In a manner involving charged-particle migration using monomeric methods.
+monoimmunoprecipitaties	Mono-immunoprecipitat-ies	Multiple procedures or instances of monomeric antigen-antibody precipitation.
+monoimmunoprecipitatist	Mono-immunoprecipitat-ist	A specialist who performs monomeric antigen-antibody precipitation.
+monointerferometrically	Mono-interferometr-ically	In a manner involving wave-interference measurement using monomeric methods.
+multiimmunoprecipitatic	Multi-immunoprecipitat-ic	Relating to or characterized by multi-channel antigen-antibody precipitation.
+multirefractometrically	Multi-refractometr-ically	In a manner involving refractive-index measurement using multi-channel methods.
+nephrocardiographically	Nephro-cardiograph-ically	In a manner involving heart-rhythm recording using renal methods.
+nephrocrystallographies	Nephro-crystallograph-ies	Multiple procedures or instances of renal crystal-structure determination.
+nephrocrystallographist	Nephro-crystallograph-ist	A specialist who performs renal crystal-structure determination.
+nephrodensitometrically	Nephro-densitometr-ically	In a manner involving optical-density measurement using renal methods.
+nephroencephalographies	Nephro-encephalograph-ies	Multiple procedures or instances of renal brain-wave recording.
+nephroencephalographist	Nephro-encephalograph-ist	A specialist who performs renal brain-wave recording.
+nephroimmunoprecipitaty	Nephro-immunoprecipitat-y	The diagnostic or analytical technique of renal antigen-antibody precipitation.
+nephronephelometrically	Nephro-nephelometr-ically	In a manner involving suspended-particle light scattering using renal methods.
+nephropolarographically	Nephro-polarograph-ically	In a manner involving electrochemical current-voltage analysis using renal methods.
+nephrospectrometrically	Nephro-spectrometr-ically	In a manner involving wavelength-spectrum analysis using renal methods.
+nephroturbidimetrically	Nephro-turbidimetr-ically	In a manner involving solution-cloudiness measurement using renal methods.
+neuroimmunoprecipitatic	Neuro-immunoprecipitat-ic	Relating to or characterized by neural antigen-antibody precipitation.
+neurorefractometrically	Neuro-refractometr-ically	In a manner involving refractive-index measurement using neural methods.
+osteoimmunoprecipitatic	Osteo-immunoprecipitat-ic	Relating to or characterized by skeletal antigen-antibody precipitation.
+osteorefractometrically	Osteo-refractometr-ically	In a manner involving refractive-index measurement using skeletal methods.
+overintellectualization	Over-intellect-ual-ization	Excessive use of abstract thinking or reasoning to avoid confronting emotional conflict.
+photoimmunoprecipitatic	Photo-immunoprecipitat-ic	Relating to or characterized by light-based antigen-antibody precipitation.
+photorefractometrically	Photo-refractometr-ically	In a manner involving refractive-index measurement using light-based methods.
+pneumocardiographically	Pneumo-cardiograph-ically	In a manner involving heart-rhythm recording using pulmonary methods.
+pneumocrystallographies	Pneumo-crystallograph-ies	Multiple procedures or instances of pulmonary crystal-structure determination.
+pneumocrystallographist	Pneumo-crystallograph-ist	A specialist who performs pulmonary crystal-structure determination.
+pneumodensitometrically	Pneumo-densitometr-ically	In a manner involving optical-density measurement using pulmonary methods.
+pneumoencephalographies	Pneumo-encephalograph-ies	Multiple procedures or instances of pulmonary brain-wave recording.
+pneumoencephalographist	Pneumo-encephalograph-ist	A specialist who performs pulmonary brain-wave recording.
+pneumoimmunoprecipitaty	Pneumo-immunoprecipitat-y	The diagnostic or analytical technique of pulmonary antigen-antibody precipitation.
+pneumonephelometrically	Pneumo-nephelometr-ically	In a manner involving suspended-particle light scattering using pulmonary methods.
+pneumopolarographically	Pneumo-polarograph-ically	In a manner involving electrochemical current-voltage analysis using pulmonary methods.
+pneumospectrometrically	Pneumo-spectrometr-ically	In a manner involving wavelength-spectrum analysis using pulmonary methods.
+pneumoturbidimetrically	Pneumo-turbidimetr-ically	In a manner involving solution-cloudiness measurement using pulmonary methods.
+polychromatographically	Poly-chromatograph-ically	In a manner involving chemical mixture separation using polymeric methods.
+polyelectrophoresically	Poly-electrophores-ically	In a manner involving charged-particle migration using polymeric methods.
+polyimmunoprecipitaties	Poly-immunoprecipitat-ies	Multiple procedures or instances of polymeric antigen-antibody precipitation.
+polyimmunoprecipitatist	Poly-immunoprecipitat-ist	A specialist who performs polymeric antigen-antibody precipitation.
+polyinterferometrically	Poly-interferometr-ically	In a manner involving wave-interference measurement using polymeric methods.
+pseudocardiographically	Pseudo-cardiograph-ically	In a manner involving heart-rhythm recording using simulated methods.
+pseudocrystallographies	Pseudo-crystallograph-ies	Multiple procedures or instances of simulated crystal-structure determination.
+pseudocrystallographist	Pseudo-crystallograph-ist	A specialist who performs simulated crystal-structure determination.
+pseudodensitometrically	Pseudo-densitometr-ically	In a manner involving optical-density measurement using simulated methods.
+pseudoencephalographies	Pseudo-encephalograph-ies	Multiple procedures or instances of simulated brain-wave recording.
+pseudoencephalographist	Pseudo-encephalograph-ist	A specialist who performs simulated brain-wave recording.
+pseudoimmunoprecipitaty	Pseudo-immunoprecipitat-y	The diagnostic or analytical technique of simulated antigen-antibody precipitation.
+pseudonephelometrically	Pseudo-nephelometr-ically	In a manner involving suspended-particle light scattering using simulated methods.
+pseudopolarographically	Pseudo-polarograph-ically	In a manner involving electrochemical current-voltage analysis using simulated methods.
+pseudospectrometrically	Pseudo-spectrometr-ically	In a manner involving wavelength-spectrum analysis using simulated methods.
+pseudoturbidimetrically	Pseudo-turbidimetr-ically	In a manner involving solution-cloudiness measurement using simulated methods.
+quasiimmunoprecipitatic	Quasi-immunoprecipitat-ic	Relating to or characterized by partial antigen-antibody precipitation.
+quasirefractometrically	Quasi-refractometr-ically	In a manner involving refractive-index measurement using partial methods.
+radioimmunoprecipitatic	Radio-immunoprecipitat-ic	Relating to or characterized by radiative antigen-antibody precipitation.
+radiorefractometrically	Radio-refractometr-ically	In a manner involving refractive-index measurement using radiative methods.
+spectroangiographically	Spectro-angiograph-ically	In a manner involving blood-vessel imaging using spectral methods.
+spectrocalorimetrically	Spectro-calorimetr-ically	In a manner involving heat-transfer measurement using spectral methods.
+spectrochromatographies	Spectro-chromatograph-ies	Multiple procedures or instances of spectral chemical mixture separation.
+spectrochromatographist	Spectro-chromatograph-ist	A specialist who performs spectral chemical mixture separation.
+spectrocolorimetrically	Spectro-colorimetr-ically	In a manner involving color-concentration analysis using spectral methods.
+spectrocrystallographic	Spectro-crystallograph-ic	Relating to or characterized by spectral crystal-structure determination.
+spectroelectrophoresies	Spectro-electrophores-ies	Multiple procedures or instances of spectral charged-particle migration.
+spectroelectrophoresist	Spectro-electrophores-ist	A specialist who performs spectral charged-particle migration.
+spectroencephalographic	Spectro-encephalograph-ic	Relating to or characterized by spectral brain-wave recording.
+spectrofluorometrically	Spectro-fluorometr-ically	In a manner involving fluorescence measurement using spectral methods.
+spectrointerferometries	Spectro-interferometr-ies	Multiple procedures or instances of spectral wave-interference measurement.
+spectrointerferometrist	Spectro-interferometr-ist	A specialist who performs spectral wave-interference measurement.
+spectromyelographically	Spectro-myelograph-ically	In a manner involving spinal-canal imaging using spectral methods.
+spectroradiographically	Spectro-radiograph-ically	In a manner involving radiation imaging using spectral methods.
+spectrothermometrically	Spectro-thermometr-ically	In a manner involving temperature quantification using spectral methods.
+stereocardiographically	Stereo-cardiograph-ically	In a manner involving heart-rhythm recording using spatial methods.
+stereocrystallographies	Stereo-crystallograph-ies	Multiple procedures or instances of spatial crystal-structure determination.
+stereocrystallographist	Stereo-crystallograph-ist	A specialist who performs spatial crystal-structure determination.
+stereodensitometrically	Stereo-densitometr-ically	In a manner involving optical-density measurement using spatial methods.
+stereoencephalographies	Stereo-encephalograph-ies	Multiple procedures or instances of spatial brain-wave recording.
+stereoencephalographist	Stereo-encephalograph-ist	A specialist who performs spatial brain-wave recording.
+stereoimmunoprecipitaty	Stereo-immunoprecipitat-y	The diagnostic or analytical technique of spatial antigen-antibody precipitation.
+stereonephelometrically	Stereo-nephelometr-ically	In a manner involving suspended-particle light scattering using spatial methods.
+stereopolarographically	Stereo-polarograph-ically	In a manner involving electrochemical current-voltage analysis using spatial methods.
+stereospectrometrically	Stereo-spectrometr-ically	In a manner involving wavelength-spectrum analysis using spatial methods.
+stereoturbidimetrically	Stereo-turbidimetr-ically	In a manner involving solution-cloudiness measurement using spatial methods.
+subcrystallographically	Sub-crystallograph-ically	In a manner involving crystal-structure determination using sub-threshold methods.
+subencephalographically	Sub-encephalograph-ically	In a manner involving brain-wave recording using sub-threshold methods.
+superimmunoprecipitatic	Super-immunoprecipitat-ic	Relating to or characterized by super-resolved antigen-antibody precipitation.
+superrefractometrically	Super-refractometr-ically	In a manner involving refractive-index measurement using super-resolved methods.
+thermocardiographically	Thermo-cardiograph-ically	In a manner involving heart-rhythm recording using thermal methods.
+thermocrystallographies	Thermo-crystallograph-ies	Multiple procedures or instances of thermal crystal-structure determination.
+thermocrystallographist	Thermo-crystallograph-ist	A specialist who performs thermal crystal-structure determination.
+thermodensitometrically	Thermo-densitometr-ically	In a manner involving optical-density measurement using thermal methods.
+thermoencephalographies	Thermo-encephalograph-ies	Multiple procedures or instances of thermal brain-wave recording.
+thermoencephalographist	Thermo-encephalograph-ist	A specialist who performs thermal brain-wave recording.
+thermoimmunoprecipitaty	Thermo-immunoprecipitat-y	The diagnostic or analytical technique of thermal antigen-antibody precipitation.
+thermonephelometrically	Thermo-nephelometr-ically	In a manner involving suspended-particle light scattering using thermal methods.
+thermopolarographically	Thermo-polarograph-ically	In a manner involving electrochemical current-voltage analysis using thermal methods.
+thermospectrometrically	Thermo-spectrometr-ically	In a manner involving wavelength-spectrum analysis using thermal methods.
+thermoturbidimetrically	Thermo-turbidimetr-ically	In a manner involving solution-cloudiness measurement using thermal methods.
+transimmunoprecipitatic	Trans-immunoprecipitat-ic	Relating to or characterized by cross-membrane antigen-antibody precipitation.
+transrefractometrically	Trans-refractometr-ically	In a manner involving refractive-index measurement using cross-membrane methods.
+ultraimmunoprecipitatic	Ultra-immunoprecipitat-ic	Relating to or characterized by high-frequency antigen-antibody precipitation.
+ultrarefractometrically	Ultra-refractometr-ically	In a manner involving refractive-index measurement using high-frequency methods.
+antiimmunoprecipitatic	Anti-immunoprecipitat-ic	Relating to or characterized by inhibitory antigen-antibody precipitation.
+antirefractometrically	Anti-refractometr-ically	In a manner involving refractive-index measurement using inhibitory methods.
+biochromatographically	Bio-chromatograph-ically	In a manner involving chemical mixture separation using biological methods.
+bioelectrophoresically	Bio-electrophores-ically	In a manner involving charged-particle migration using biological methods.
+bioimmunoprecipitaties	Bio-immunoprecipitat-ies	Multiple procedures or instances of biological antigen-antibody precipitation.
+bioimmunoprecipitatist	Bio-immunoprecipitat-ist	A specialist who performs biological antigen-antibody precipitation.
+biointerferometrically	Bio-interferometr-ically	In a manner involving wave-interference measurement using biological methods.
+cardioangiographically	Cardio-angiograph-ically	In a manner involving blood-vessel imaging using cardiac methods.
+cardiocalorimetrically	Cardio-calorimetr-ically	In a manner involving heat-transfer measurement using cardiac methods.
+cardiochromatographies	Cardio-chromatograph-ies	Multiple procedures or instances of cardiac chemical mixture separation.
+cardiochromatographist	Cardio-chromatograph-ist	A specialist who performs cardiac chemical mixture separation.
+cardiocolorimetrically	Cardio-colorimetr-ically	In a manner involving color-concentration analysis using cardiac methods.
+cardiocrystallographic	Cardio-crystallograph-ic	Relating to or characterized by cardiac crystal-structure determination.
+cardioelectrophoresies	Cardio-electrophores-ies	Multiple procedures or instances of cardiac charged-particle migration.
+cardioelectrophoresist	Cardio-electrophores-ist	A specialist who performs cardiac charged-particle migration.
+cardioencephalographic	Cardio-encephalograph-ic	Relating to or characterized by cardiac brain-wave recording.
+cardiofluorometrically	Cardio-fluorometr-ically	In a manner involving fluorescence measurement using cardiac methods.
+cardiointerferometries	Cardio-interferometr-ies	Multiple procedures or instances of cardiac wave-interference measurement.
+cardiointerferometrist	Cardio-interferometr-ist	A specialist who performs cardiac wave-interference measurement.
+cardiomyelographically	Cardio-myelograph-ically	In a manner involving spinal-canal imaging using cardiac methods.
+cardioradiographically	Cardio-radiograph-ically	In a manner involving radiation imaging using cardiac methods.
+cardiothermometrically	Cardio-thermometr-ically	In a manner involving temperature quantification using cardiac methods.
+chemocardiographically	Chemo-cardiograph-ically	In a manner involving heart-rhythm recording using chemical methods.
+chemocrystallographies	Chemo-crystallograph-ies	Multiple procedures or instances of chemical crystal-structure determination.
+chemocrystallographist	Chemo-crystallograph-ist	A specialist who performs chemical crystal-structure determination.
+chemodensitometrically	Chemo-densitometr-ically	In a manner involving optical-density measurement using chemical methods.
+chemoencephalographies	Chemo-encephalograph-ies	Multiple procedures or instances of chemical brain-wave recording.
+chemoencephalographist	Chemo-encephalograph-ist	A specialist who performs chemical brain-wave recording.
+chemoimmunoprecipitaty	Chemo-immunoprecipitat-y	The diagnostic or analytical technique of chemical antigen-antibody precipitation.
+chemonephelometrically	Chemo-nephelometr-ically	In a manner involving suspended-particle light scattering using chemical methods.
+chemopolarographically	Chemo-polarograph-ically	In a manner involving electrochemical current-voltage analysis using chemical methods.
+chemospectrometrically	Chemo-spectrometr-ically	In a manner involving wavelength-spectrum analysis using chemical methods.
+chemoturbidimetrically	Chemo-turbidimetr-ically	In a manner involving solution-cloudiness measurement using chemical methods.
+cholecystoduodenostomy	Chole-cysto-duodeno-stomy	Surgical formation of a direct passage between the gallbladder and the duodenum.
+chronoangiographically	Chrono-angiograph-ically	In a manner involving blood-vessel imaging using time-resolved methods.
+chronocalorimetrically	Chrono-calorimetr-ically	In a manner involving heat-transfer measurement using time-resolved methods.
+chronochromatographies	Chrono-chromatograph-ies	Multiple procedures or instances of time-resolved chemical mixture separation.
+chronochromatographist	Chrono-chromatograph-ist	A specialist who performs time-resolved chemical mixture separation.
+chronocolorimetrically	Chrono-colorimetr-ically	In a manner involving color-concentration analysis using time-resolved methods.
+chronocrystallographic	Chrono-crystallograph-ic	Relating to or characterized by time-resolved crystal-structure determination.
+chronoelectrophoresies	Chrono-electrophores-ies	Multiple procedures or instances of time-resolved charged-particle migration.
+chronoelectrophoresist	Chrono-electrophores-ist	A specialist who performs time-resolved charged-particle migration.
+chronoencephalographic	Chrono-encephalograph-ic	Relating to or characterized by time-resolved brain-wave recording.
+chronofluorometrically	Chrono-fluorometr-ically	In a manner involving fluorescence measurement using time-resolved methods.
+chronointerferometries	Chrono-interferometr-ies	Multiple procedures or instances of time-resolved wave-interference measurement.
+chronointerferometrist	Chrono-interferometr-ist	A specialist who performs time-resolved wave-interference measurement.
+chronomyelographically	Chrono-myelograph-ically	In a manner involving spinal-canal imaging using time-resolved methods.
+chronoradiographically	Chrono-radiograph-ically	In a manner involving radiation imaging using time-resolved methods.
+chronothermometrically	Chrono-thermometr-ically	In a manner involving temperature quantification using time-resolved methods.
+counterrevolutionaries	Counter-revolution-aries	People who oppose or act against a political or social revolution.
+cryptoangiographically	Crypto-angiograph-ically	In a manner involving blood-vessel imaging using cryptographic methods.
+cryptocalorimetrically	Crypto-calorimetr-ically	In a manner involving heat-transfer measurement using cryptographic methods.
+cryptochromatographies	Crypto-chromatograph-ies	Multiple procedures or instances of cryptographic chemical mixture separation.
+cryptochromatographist	Crypto-chromatograph-ist	A specialist who performs cryptographic chemical mixture separation.
+cryptocolorimetrically	Crypto-colorimetr-ically	In a manner involving color-concentration analysis using cryptographic methods.
+cryptocrystallographic	Crypto-crystallograph-ic	Relating to or characterized by cryptographic crystal-structure determination.
+cryptoelectrophoresies	Crypto-electrophores-ies	Multiple procedures or instances of cryptographic charged-particle migration.
+cryptoelectrophoresist	Crypto-electrophores-ist	A specialist who performs cryptographic charged-particle migration.
+cryptoencephalographic	Crypto-encephalograph-ic	Relating to or characterized by cryptographic brain-wave recording.
+cryptofluorometrically	Crypto-fluorometr-ically	In a manner involving fluorescence measurement using cryptographic methods.
+cryptointerferometries	Crypto-interferometr-ies	Multiple procedures or instances of cryptographic wave-interference measurement.
+cryptointerferometrist	Crypto-interferometr-ist	A specialist who performs cryptographic wave-interference measurement.
+cryptomyelographically	Crypto-myelograph-ically	In a manner involving spinal-canal imaging using cryptographic methods.
+cryptoradiographically	Crypto-radiograph-ically	In a manner involving radiation imaging using cryptographic methods.
+cryptothermometrically	Crypto-thermometr-ically	In a manner involving temperature quantification using cryptographic methods.
+cytoimmunoprecipitatic	Cyto-immunoprecipitat-ic	Relating to or characterized by cellular antigen-antibody precipitation.
+cytorefractometrically	Cyto-refractometr-ically	In a manner involving refractive-index measurement using cellular methods.
+deinstitutionalization	De-institution-al-ization	The process of replacing long-stay psychiatric hospitals with less isolated community mental health services.
+dermacardiographically	Derma-cardiograph-ically	In a manner involving heart-rhythm recording using dermal methods.
+dermacrystallographies	Derma-crystallograph-ies	Multiple procedures or instances of dermal crystal-structure determination.
+dermacrystallographist	Derma-crystallograph-ist	A specialist who performs dermal crystal-structure determination.
+dermadensitometrically	Derma-densitometr-ically	In a manner involving optical-density measurement using dermal methods.
+dermaencephalographies	Derma-encephalograph-ies	Multiple procedures or instances of dermal brain-wave recording.
+dermaencephalographist	Derma-encephalograph-ist	A specialist who performs dermal brain-wave recording.
+dermaimmunoprecipitaty	Derma-immunoprecipitat-y	The diagnostic or analytical technique of dermal antigen-antibody precipitation.
+dermanephelometrically	Derma-nephelometr-ically	In a manner involving suspended-particle light scattering using dermal methods.
+dermapolarographically	Derma-polarograph-ically	In a manner involving electrochemical current-voltage analysis using dermal methods.
+dermaspectrometrically	Derma-spectrometr-ically	In a manner involving wavelength-spectrum analysis using dermal methods.
+dermaturbidimetrically	Derma-turbidimetr-ically	In a manner involving solution-cloudiness measurement using dermal methods.
+electrochromatographic	Electro-chromatograph-ic	Relating to or characterized by electrical chemical mixture separation.
+electrocrystallography	Electro-crystallograph-y	The diagnostic or analytical technique of electrical crystal-structure determination.
+electroelectrophoresic	Electro-electrophores-ic	Relating to or characterized by electrical charged-particle migration.
+electroencephalography	Electro-encephalograph-y	The diagnostic or analytical technique of electrical brain-wave recording.
+electrointerferometric	Electro-interferometr-ic	Relating to or characterized by electrical wave-interference measurement.
+electrophotometrically	Electro-photometr-ically	In a manner involving light-intensity measurement using electrical methods.
+electrorefractometries	Electro-refractometr-ies	Multiple procedures or instances of electrical refractive-index measurement.
+electrorefractometrist	Electro-refractometr-ist	A specialist who performs electrical refractive-index measurement.
+electrosonographically	Electro-sonograph-ically	In a manner involving ultrasound imaging using electrical methods.
+electrotomographically	Electro-tomograph-ically	In a manner involving cross-sectional imaging using electrical methods.
+electroviscometrically	Electro-viscometr-ically	In a manner involving fluid-viscosity measurement using electrical methods.
+endoimmunoprecipitatic	Endo-immunoprecipitat-ic	Relating to or characterized by internal antigen-antibody precipitation.
+endorefractometrically	Endo-refractometr-ically	In a manner involving refractive-index measurement using internal methods.
+exochromatographically	Exo-chromatograph-ically	In a manner involving chemical mixture separation using external methods.
+exoelectrophoresically	Exo-electrophores-ically	In a manner involving charged-particle migration using external methods.
+exoimmunoprecipitaties	Exo-immunoprecipitat-ies	Multiple procedures or instances of external antigen-antibody precipitation.
+exoimmunoprecipitatist	Exo-immunoprecipitat-ist	A specialist who performs external antigen-antibody precipitation.
+exointerferometrically	Exo-interferometr-ically	In a manner involving wave-interference measurement using external methods.
+gastroangiographically	Gastro-angiograph-ically	In a manner involving blood-vessel imaging using gastric methods.
+gastrocalorimetrically	Gastro-calorimetr-ically	In a manner involving heat-transfer measurement using gastric methods.
+gastrochromatographies	Gastro-chromatograph-ies	Multiple procedures or instances of gastric chemical mixture separation.
+gastrochromatographist	Gastro-chromatograph-ist	A specialist who performs gastric chemical mixture separation.
+gastrocolorimetrically	Gastro-colorimetr-ically	In a manner involving color-concentration analysis using gastric methods.
+gastrocrystallographic	Gastro-crystallograph-ic	Relating to or characterized by gastric crystal-structure determination.
+gastroelectrophoresies	Gastro-electrophores-ies	Multiple procedures or instances of gastric charged-particle migration.
+gastroelectrophoresist	Gastro-electrophores-ist	A specialist who performs gastric charged-particle migration.
+gastroencephalographic	Gastro-encephalograph-ic	Relating to or characterized by gastric brain-wave recording.
+gastrofluorometrically	Gastro-fluorometr-ically	In a manner involving fluorescence measurement using gastric methods.
+gastrointerferometries	Gastro-interferometr-ies	Multiple procedures or instances of gastric wave-interference measurement.
+gastrointerferometrist	Gastro-interferometr-ist	A specialist who performs gastric wave-interference measurement.
+gastromyelographically	Gastro-myelograph-ically	In a manner involving spinal-canal imaging using gastric methods.
+gastroradiographically	Gastro-radiograph-ically	In a manner involving radiation imaging using gastric methods.
+gastrothermometrically	Gastro-thermometr-ically	In a manner involving temperature quantification using gastric methods.
+hemaimmunoprecipitatic	Hema-immunoprecipitat-ic	Relating to or characterized by hematological antigen-antibody precipitation.
+hemarefractometrically	Hema-refractometr-ically	In a manner involving refractive-index measurement using hematological methods.
+hepatoangiographically	Hepato-angiograph-ically	In a manner involving blood-vessel imaging using hepatic methods.
+hepatocalorimetrically	Hepato-calorimetr-ically	In a manner involving heat-transfer measurement using hepatic methods.
+hepatochromatographies	Hepato-chromatograph-ies	Multiple procedures or instances of hepatic chemical mixture separation.
+hepatochromatographist	Hepato-chromatograph-ist	A specialist who performs hepatic chemical mixture separation.
+hepatocolorimetrically	Hepato-colorimetr-ically	In a manner involving color-concentration analysis using hepatic methods.
+hepatocrystallographic	Hepato-crystallograph-ic	Relating to or characterized by hepatic crystal-structure determination.
+hepatoelectrophoresies	Hepato-electrophores-ies	Multiple procedures or instances of hepatic charged-particle migration.
+hepatoelectrophoresist	Hepato-electrophores-ist	A specialist who performs hepatic charged-particle migration.
+hepatoencephalographic	Hepato-encephalograph-ic	Relating to or characterized by hepatic brain-wave recording.
+hepatofluorometrically	Hepato-fluorometr-ically	In a manner involving fluorescence measurement using hepatic methods.
+hepatointerferometries	Hepato-interferometr-ies	Multiple procedures or instances of hepatic wave-interference measurement.
+hepatointerferometrist	Hepato-interferometr-ist	A specialist who performs hepatic wave-interference measurement.
+hepatomyelographically	Hepato-myelograph-ically	In a manner involving spinal-canal imaging using hepatic methods.
+hepatoradiographically	Hepato-radiograph-ically	In a manner involving radiation imaging using hepatic methods.
+hepatothermometrically	Hepato-thermometr-ically	In a manner involving temperature quantification using hepatic methods.
+histocardiographically	Histo-cardiograph-ically	In a manner involving heart-rhythm recording using tissue-level methods.
+histocrystallographies	Histo-crystallograph-ies	Multiple procedures or instances of tissue-level crystal-structure determination.
+histocrystallographist	Histo-crystallograph-ist	A specialist who performs tissue-level crystal-structure determination.
+histodensitometrically	Histo-densitometr-ically	In a manner involving optical-density measurement using tissue-level methods.
+histoencephalographies	Histo-encephalograph-ies	Multiple procedures or instances of tissue-level brain-wave recording.
+histoencephalographist	Histo-encephalograph-ist	A specialist who performs tissue-level brain-wave recording.
+histoimmunoprecipitaty	Histo-immunoprecipitat-y	The diagnostic or analytical technique of tissue-level antigen-antibody precipitation.
+histonephelometrically	Histo-nephelometr-ically	In a manner involving suspended-particle light scattering using tissue-level methods.
+histopolarographically	Histo-polarograph-ically	In a manner involving electrochemical current-voltage analysis using tissue-level methods.
+histospectrometrically	Histo-spectrometr-ically	In a manner involving wavelength-spectrum analysis using tissue-level methods.
+histoturbidimetrically	Histo-turbidimetr-ically	In a manner involving solution-cloudiness measurement using tissue-level methods.
+hydrocardiographically	Hydro-cardiograph-ically	In a manner involving heart-rhythm recording using aqueous methods.
+hydrocrystallographies	Hydro-crystallograph-ies	Multiple procedures or instances of aqueous crystal-structure determination.
+hydrocrystallographist	Hydro-crystallograph-ist	A specialist who performs aqueous crystal-structure determination.
+hydrodensitometrically	Hydro-densitometr-ically	In a manner involving optical-density measurement using aqueous methods.
+hydroencephalographies	Hydro-encephalograph-ies	Multiple procedures or instances of aqueous brain-wave recording.
+hydroencephalographist	Hydro-encephalograph-ist	A specialist who performs aqueous brain-wave recording.
+hydroimmunoprecipitaty	Hydro-immunoprecipitat-y	The diagnostic or analytical technique of aqueous antigen-antibody precipitation.
+hydronephelometrically	Hydro-nephelometr-ically	In a manner involving suspended-particle light scattering using aqueous methods.
+hydropolarographically	Hydro-polarograph-ically	In a manner involving electrochemical current-voltage analysis using aqueous methods.
+hydrospectrometrically	Hydro-spectrometr-ically	In a manner involving wavelength-spectrum analysis using aqueous methods.
+hydroturbidimetrically	Hydro-turbidimetr-ically	In a manner involving solution-cloudiness measurement using aqueous methods.
+hypercardiographically	Hyper-cardiograph-ically	In a manner involving heart-rhythm recording using elevated methods.
+hypercrystallographies	Hyper-crystallograph-ies	Multiple procedures or instances of elevated crystal-structure determination.
+hypercrystallographist	Hyper-crystallograph-ist	A specialist who performs elevated crystal-structure determination.
+hyperdensitometrically	Hyper-densitometr-ically	In a manner involving optical-density measurement using elevated methods.
+hyperencephalographies	Hyper-encephalograph-ies	Multiple procedures or instances of elevated brain-wave recording.
+hyperencephalographist	Hyper-encephalograph-ist	A specialist who performs elevated brain-wave recording.
+hyperimmunoprecipitaty	Hyper-immunoprecipitat-y	The diagnostic or analytical technique of elevated antigen-antibody precipitation.
+hypernephelometrically	Hyper-nephelometr-ically	In a manner involving suspended-particle light scattering using elevated methods.
+hyperpolarographically	Hyper-polarograph-ically	In a manner involving electrochemical current-voltage analysis using elevated methods.
+hyperspectrometrically	Hyper-spectrometr-ically	In a manner involving wavelength-spectrum analysis using elevated methods.
+hyperturbidimetrically	Hyper-turbidimetr-ically	In a manner involving solution-cloudiness measurement using elevated methods.
+hypoimmunoprecipitatic	Hypo-immunoprecipitat-ic	Relating to or characterized by reduced antigen-antibody precipitation.
+hyporefractometrically	Hypo-refractometr-ically	In a manner involving refractive-index measurement using reduced methods.
+immunoangiographically	Immuno-angiograph-ically	In a manner involving blood-vessel imaging using immunological methods.
+immunocalorimetrically	Immuno-calorimetr-ically	In a manner involving heat-transfer measurement using immunological methods.
+immunochromatographies	Immuno-chromatograph-ies	Multiple procedures or instances of immunological chemical mixture separation.
+immunochromatographist	Immuno-chromatograph-ist	A specialist who performs immunological chemical mixture separation.
+immunocolorimetrically	Immuno-colorimetr-ically	In a manner involving color-concentration analysis using immunological methods.
+immunocrystallographic	Immuno-crystallograph-ic	Relating to or characterized by immunological crystal-structure determination.
+immunoelectrophoresies	Immuno-electrophores-ies	Multiple procedures or instances of immunological charged-particle migration.
+immunoelectrophoresist	Immuno-electrophores-ist	A specialist who performs immunological charged-particle migration.
+immunoencephalographic	Immuno-encephalograph-ic	Relating to or characterized by immunological brain-wave recording.
+immunofluorometrically	Immuno-fluorometr-ically	In a manner involving fluorescence measurement using immunological methods.
+immunointerferometries	Immuno-interferometr-ies	Multiple procedures or instances of immunological wave-interference measurement.
+immunointerferometrist	Immuno-interferometr-ist	A specialist who performs immunological wave-interference measurement.
+immunomyelographically	Immuno-myelograph-ically	In a manner involving spinal-canal imaging using immunological methods.
+immunoradiographically	Immuno-radiograph-ically	In a manner involving radiation imaging using immunological methods.
+immunothermometrically	Immuno-thermometr-ically	In a manner involving temperature quantification using immunological methods.
+intercardiographically	Inter-cardiograph-ically	In a manner involving heart-rhythm recording using inter-system methods.
+intercrystallographies	Inter-crystallograph-ies	Multiple procedures or instances of inter-system crystal-structure determination.
+intercrystallographist	Inter-crystallograph-ist	A specialist who performs inter-system crystal-structure determination.
+interdensitometrically	Inter-densitometr-ically	In a manner involving optical-density measurement using inter-system methods.
+interencephalographies	Inter-encephalograph-ies	Multiple procedures or instances of inter-system brain-wave recording.
+interencephalographist	Inter-encephalograph-ist	A specialist who performs inter-system brain-wave recording.
+interimmunoprecipitaty	Inter-immunoprecipitat-y	The diagnostic or analytical technique of inter-system antigen-antibody precipitation.
+internephelometrically	Inter-nephelometr-ically	In a manner involving suspended-particle light scattering using inter-system methods.
+interpolarographically	Inter-polarograph-ically	In a manner involving electrochemical current-voltage analysis using inter-system methods.
+interspectrometrically	Inter-spectrometr-ically	In a manner involving wavelength-spectrum analysis using inter-system methods.
+interturbidimetrically	Inter-turbidimetr-ically	In a manner involving solution-cloudiness measurement using inter-system methods.
+intracardiographically	Intra-cardiograph-ically	In a manner involving heart-rhythm recording using intra-system methods.
+intracrystallographies	Intra-crystallograph-ies	Multiple procedures or instances of intra-system crystal-structure determination.
+intracrystallographist	Intra-crystallograph-ist	A specialist who performs intra-system crystal-structure determination.
+intradensitometrically	Intra-densitometr-ically	In a manner involving optical-density measurement using intra-system methods.
+intraencephalographies	Intra-encephalograph-ies	Multiple procedures or instances of intra-system brain-wave recording.
+intraencephalographist	Intra-encephalograph-ist	A specialist who performs intra-system brain-wave recording.
+intraimmunoprecipitaty	Intra-immunoprecipitat-y	The diagnostic or analytical technique of intra-system antigen-antibody precipitation.
+intranephelometrically	Intra-nephelometr-ically	In a manner involving suspended-particle light scattering using intra-system methods.
+intrapolarographically	Intra-polarograph-ically	In a manner involving electrochemical current-voltage analysis using intra-system methods.
+intraspectrometrically	Intra-spectrometr-ically	In a manner involving wavelength-spectrum analysis using intra-system methods.
+intraturbidimetrically	Intra-turbidimetr-ically	In a manner involving solution-cloudiness measurement using intra-system methods.
+isochromatographically	Iso-chromatograph-ically	In a manner involving chemical mixture separation using isomeric methods.
+isoelectrophoresically	Iso-electrophores-ically	In a manner involving charged-particle migration using isomeric methods.
+isoimmunoprecipitaties	Iso-immunoprecipitat-ies	Multiple procedures or instances of isomeric antigen-antibody precipitation.
+isoimmunoprecipitatist	Iso-immunoprecipitat-ist	A specialist who performs isomeric antigen-antibody precipitation.
+isointerferometrically	Iso-interferometr-ically	In a manner involving wave-interference measurement using isomeric methods.
+magnetochromatographic	Magneto-chromatograph-ic	Relating to or characterized by magnetic chemical mixture separation.
+magnetocrystallography	Magneto-crystallograph-y	The diagnostic or analytical technique of magnetic crystal-structure determination.
+magnetoelectrophoresic	Magneto-electrophores-ic	Relating to or characterized by magnetic charged-particle migration.
+magnetoencephalography	Magneto-encephalograph-y	The diagnostic or analytical technique of magnetic brain-wave recording.
+magnetointerferometric	Magneto-interferometr-ic	Relating to or characterized by magnetic wave-interference measurement.
+magnetophotometrically	Magneto-photometr-ically	In a manner involving light-intensity measurement using magnetic methods.
+magnetorefractometries	Magneto-refractometr-ies	Multiple procedures or instances of magnetic refractive-index measurement.
+magnetorefractometrist	Magneto-refractometr-ist	A specialist who performs magnetic refractive-index measurement.
+magnetosonographically	Magneto-sonograph-ically	In a manner involving ultrasound imaging using magnetic methods.
+magnetotomographically	Magneto-tomograph-ically	In a manner involving cross-sectional imaging using magnetic methods.
+magnetoviscometrically	Magneto-viscometr-ically	In a manner involving fluid-viscosity measurement using magnetic methods.
+microcardiographically	Micro-cardiograph-ically	In a manner involving heart-rhythm recording using microscopic methods.
+microcrystallographies	Micro-crystallograph-ies	Multiple procedures or instances of microscopic crystal-structure determination.
+microcrystallographist	Micro-crystallograph-ist	A specialist who performs microscopic crystal-structure determination.
+microdensitometrically	Micro-densitometr-ically	In a manner involving optical-density measurement using microscopic methods.
+microencephalographies	Micro-encephalograph-ies	Multiple procedures or instances of microscopic brain-wave recording.
+microencephalographist	Micro-encephalograph-ist	A specialist who performs microscopic brain-wave recording.
+microimmunoprecipitaty	Micro-immunoprecipitat-y	The diagnostic or analytical technique of microscopic antigen-antibody precipitation.
+micronephelometrically	Micro-nephelometr-ically	In a manner involving suspended-particle light scattering using microscopic methods.
+micropolarographically	Micro-polarograph-ically	In a manner involving electrochemical current-voltage analysis using microscopic methods.
+microspectrometrically	Micro-spectrometr-ically	In a manner involving wavelength-spectrum analysis using microscopic methods.
+microturbidimetrically	Micro-turbidimetr-ically	In a manner involving solution-cloudiness measurement using microscopic methods.
+monoimmunoprecipitatic	Mono-immunoprecipitat-ic	Relating to or characterized by monomeric antigen-antibody precipitation.
+monorefractometrically	Mono-refractometr-ically	In a manner involving refractive-index measurement using monomeric methods.
+multicardiographically	Multi-cardiograph-ically	In a manner involving heart-rhythm recording using multi-channel methods.
+multicrystallographies	Multi-crystallograph-ies	Multiple procedures or instances of multi-channel crystal-structure determination.
+multicrystallographist	Multi-crystallograph-ist	A specialist who performs multi-channel crystal-structure determination.
+multidensitometrically	Multi-densitometr-ically	In a manner involving optical-density measurement using multi-channel methods.
+multiencephalographies	Multi-encephalograph-ies	Multiple procedures or instances of multi-channel brain-wave recording.
+multiencephalographist	Multi-encephalograph-ist	A specialist who performs multi-channel brain-wave recording.
+multiimmunoprecipitaty	Multi-immunoprecipitat-y	The diagnostic or analytical technique of multi-channel antigen-antibody precipitation.
+multinephelometrically	Multi-nephelometr-ically	In a manner involving suspended-particle light scattering using multi-channel methods.
+multipolarographically	Multi-polarograph-ically	In a manner involving electrochemical current-voltage analysis using multi-channel methods.
+multispectrometrically	Multi-spectrometr-ically	In a manner involving wavelength-spectrum analysis using multi-channel methods.
+multiturbidimetrically	Multi-turbidimetr-ically	In a manner involving solution-cloudiness measurement using multi-channel methods.
+nephroangiographically	Nephro-angiograph-ically	In a manner involving blood-vessel imaging using renal methods.
+nephrocalorimetrically	Nephro-calorimetr-ically	In a manner involving heat-transfer measurement using renal methods.
+nephrochromatographies	Nephro-chromatograph-ies	Multiple procedures or instances of renal chemical mixture separation.
+nephrochromatographist	Nephro-chromatograph-ist	A specialist who performs renal chemical mixture separation.
+nephrocolorimetrically	Nephro-colorimetr-ically	In a manner involving color-concentration analysis using renal methods.
+nephrocrystallographic	Nephro-crystallograph-ic	Relating to or characterized by renal crystal-structure determination.
+nephroelectrophoresies	Nephro-electrophores-ies	Multiple procedures or instances of renal charged-particle migration.
+nephroelectrophoresist	Nephro-electrophores-ist	A specialist who performs renal charged-particle migration.
+nephroencephalographic	Nephro-encephalograph-ic	Relating to or characterized by renal brain-wave recording.
+nephrofluorometrically	Nephro-fluorometr-ically	In a manner involving fluorescence measurement using renal methods.
+nephrointerferometries	Nephro-interferometr-ies	Multiple procedures or instances of renal wave-interference measurement.
+nephrointerferometrist	Nephro-interferometr-ist	A specialist who performs renal wave-interference measurement.
+nephromyelographically	Nephro-myelograph-ically	In a manner involving spinal-canal imaging using renal methods.
+nephroradiographically	Nephro-radiograph-ically	In a manner involving radiation imaging using renal methods.
+nephrothermometrically	Nephro-thermometr-ically	In a manner involving temperature quantification using renal methods.
+neurocardiographically	Neuro-cardiograph-ically	In a manner involving heart-rhythm recording using neural methods.
+neurocrystallographies	Neuro-crystallograph-ies	Multiple procedures or instances of neural crystal-structure determination.
+neurocrystallographist	Neuro-crystallograph-ist	A specialist who performs neural crystal-structure determination.
+neurodensitometrically	Neuro-densitometr-ically	In a manner involving optical-density measurement using neural methods.
+neuroencephalographies	Neuro-encephalograph-ies	Multiple procedures or instances of neural brain-wave recording.
+neuroencephalographist	Neuro-encephalograph-ist	A specialist who performs neural brain-wave recording.
+neuroimmunoprecipitaty	Neuro-immunoprecipitat-y	The diagnostic or analytical technique of neural antigen-antibody precipitation.
+neuronephelometrically	Neuro-nephelometr-ically	In a manner involving suspended-particle light scattering using neural methods.
+neuropolarographically	Neuro-polarograph-ically	In a manner involving electrochemical current-voltage analysis using neural methods.
+neurospectrometrically	Neuro-spectrometr-ically	In a manner involving wavelength-spectrum analysis using neural methods.
+neuroturbidimetrically	Neuro-turbidimetr-ically	In a manner involving solution-cloudiness measurement using neural methods.
+osteocardiographically	Osteo-cardiograph-ically	In a manner involving heart-rhythm recording using skeletal methods.
+osteocrystallographies	Osteo-crystallograph-ies	Multiple procedures or instances of skeletal crystal-structure determination.
+osteocrystallographist	Osteo-crystallograph-ist	A specialist who performs skeletal crystal-structure determination.
+osteodensitometrically	Osteo-densitometr-ically	In a manner involving optical-density measurement using skeletal methods.
+osteoencephalographies	Osteo-encephalograph-ies	Multiple procedures or instances of skeletal brain-wave recording.
+osteoencephalographist	Osteo-encephalograph-ist	A specialist who performs skeletal brain-wave recording.
+osteoimmunoprecipitaty	Osteo-immunoprecipitat-y	The diagnostic or analytical technique of skeletal antigen-antibody precipitation.
+osteonephelometrically	Osteo-nephelometr-ically	In a manner involving suspended-particle light scattering using skeletal methods.
+osteopolarographically	Osteo-polarograph-ically	In a manner involving electrochemical current-voltage analysis using skeletal methods.
+osteospectrometrically	Osteo-spectrometr-ically	In a manner involving wavelength-spectrum analysis using skeletal methods.
+osteoturbidimetrically	Osteo-turbidimetr-ically	In a manner involving solution-cloudiness measurement using skeletal methods.
+otorhinolaryngological	Oto-rhino-laryng-o-logical	Relating to the medical specialty dealing with the ear, nose, and throat (ENT).
+photocardiographically	Photo-cardiograph-ically	In a manner involving heart-rhythm recording using light-based methods.
+photocrystallographies	Photo-crystallograph-ies	Multiple procedures or instances of light-based crystal-structure determination.
+photocrystallographist	Photo-crystallograph-ist	A specialist who performs light-based crystal-structure determination.
+photodensitometrically	Photo-densitometr-ically	In a manner involving optical-density measurement using light-based methods.
+photoencephalographies	Photo-encephalograph-ies	Multiple procedures or instances of light-based brain-wave recording.
+photoencephalographist	Photo-encephalograph-ist	A specialist who performs light-based brain-wave recording.
+photoimmunoprecipitaty	Photo-immunoprecipitat-y	The diagnostic or analytical technique of light-based antigen-antibody precipitation.
+photonephelometrically	Photo-nephelometr-ically	In a manner involving suspended-particle light scattering using light-based methods.
+photopolarographically	Photo-polarograph-ically	In a manner involving electrochemical current-voltage analysis using light-based methods.
+photospectrometrically	Photo-spectrometr-ically	In a manner involving wavelength-spectrum analysis using light-based methods.
+phototurbidimetrically	Photo-turbidimetr-ically	In a manner involving solution-cloudiness measurement using light-based methods.
+pneumoangiographically	Pneumo-angiograph-ically	In a manner involving blood-vessel imaging using pulmonary methods.
+pneumocalorimetrically	Pneumo-calorimetr-ically	In a manner involving heat-transfer measurement using pulmonary methods.
+pneumochromatographies	Pneumo-chromatograph-ies	Multiple procedures or instances of pulmonary chemical mixture separation.
+pneumochromatographist	Pneumo-chromatograph-ist	A specialist who performs pulmonary chemical mixture separation.
+pneumocolorimetrically	Pneumo-colorimetr-ically	In a manner involving color-concentration analysis using pulmonary methods.
+pneumocrystallographic	Pneumo-crystallograph-ic	Relating to or characterized by pulmonary crystal-structure determination.
+pneumoelectrophoresies	Pneumo-electrophores-ies	Multiple procedures or instances of pulmonary charged-particle migration.
+pneumoelectrophoresist	Pneumo-electrophores-ist	A specialist who performs pulmonary charged-particle migration.
+pneumoencephalographic	Pneumo-encephalograph-ic	Relating to or characterized by pulmonary brain-wave recording.
+pneumofluorometrically	Pneumo-fluorometr-ically	In a manner involving fluorescence measurement using pulmonary methods.
+pneumointerferometries	Pneumo-interferometr-ies	Multiple procedures or instances of pulmonary wave-interference measurement.
+pneumointerferometrist	Pneumo-interferometr-ist	A specialist who performs pulmonary wave-interference measurement.
+pneumomyelographically	Pneumo-myelograph-ically	In a manner involving spinal-canal imaging using pulmonary methods.
+pneumoradiographically	Pneumo-radiograph-ically	In a manner involving radiation imaging using pulmonary methods.
+pneumothermometrically	Pneumo-thermometr-ically	In a manner involving temperature quantification using pulmonary methods.
+polyimmunoprecipitatic	Poly-immunoprecipitat-ic	Relating to or characterized by polymeric antigen-antibody precipitation.
+polyrefractometrically	Poly-refractometr-ically	In a manner involving refractive-index measurement using polymeric methods.
+pseudoangiographically	Pseudo-angiograph-ically	In a manner involving blood-vessel imaging using simulated methods.
+pseudocalorimetrically	Pseudo-calorimetr-ically	In a manner involving heat-transfer measurement using simulated methods.
+pseudochromatographies	Pseudo-chromatograph-ies	Multiple procedures or instances of simulated chemical mixture separation.
+pseudochromatographist	Pseudo-chromatograph-ist	A specialist who performs simulated chemical mixture separation.
+pseudocolorimetrically	Pseudo-colorimetr-ically	In a manner involving color-concentration analysis using simulated methods.
+pseudocrystallographic	Pseudo-crystallograph-ic	Relating to or characterized by simulated crystal-structure determination.
+pseudoelectrophoresies	Pseudo-electrophores-ies	Multiple procedures or instances of simulated charged-particle migration.
+pseudoelectrophoresist	Pseudo-electrophores-ist	A specialist who performs simulated charged-particle migration.
+pseudoencephalographic	Pseudo-encephalograph-ic	Relating to or characterized by simulated brain-wave recording.
+pseudofluorometrically	Pseudo-fluorometr-ically	In a manner involving fluorescence measurement using simulated methods.
+pseudointerferometries	Pseudo-interferometr-ies	Multiple procedures or instances of simulated wave-interference measurement.
+pseudointerferometrist	Pseudo-interferometr-ist	A specialist who performs simulated wave-interference measurement.
+pseudomyelographically	Pseudo-myelograph-ically	In a manner involving spinal-canal imaging using simulated methods.
+pseudoradiographically	Pseudo-radiograph-ically	In a manner involving radiation imaging using simulated methods.
+pseudothermometrically	Pseudo-thermometr-ically	In a manner involving temperature quantification using simulated methods.
+quasicardiographically	Quasi-cardiograph-ically	In a manner involving heart-rhythm recording using partial methods.
+quasicrystallographies	Quasi-crystallograph-ies	Multiple procedures or instances of partial crystal-structure determination.
+quasicrystallographist	Quasi-crystallograph-ist	A specialist who performs partial crystal-structure determination.
+quasidensitometrically	Quasi-densitometr-ically	In a manner involving optical-density measurement using partial methods.
+quasiencephalographies	Quasi-encephalograph-ies	Multiple procedures or instances of partial brain-wave recording.
+quasiencephalographist	Quasi-encephalograph-ist	A specialist who performs partial brain-wave recording.
+quasiimmunoprecipitaty	Quasi-immunoprecipitat-y	The diagnostic or analytical technique of partial antigen-antibody precipitation.
+quasinephelometrically	Quasi-nephelometr-ically	In a manner involving suspended-particle light scattering using partial methods.
+quasipolarographically	Quasi-polarograph-ically	In a manner involving electrochemical current-voltage analysis using partial methods.
+quasispectrometrically	Quasi-spectrometr-ically	In a manner involving wavelength-spectrum analysis using partial methods.
+quasiturbidimetrically	Quasi-turbidimetr-ically	In a manner involving solution-cloudiness measurement using partial methods.
+radiocardiographically	Radio-cardiograph-ically	In a manner involving heart-rhythm recording using radiative methods.
+radiocrystallographies	Radio-crystallograph-ies	Multiple procedures or instances of radiative crystal-structure determination.
+radiocrystallographist	Radio-crystallograph-ist	A specialist who performs radiative crystal-structure determination.
+radiodensitometrically	Radio-densitometr-ically	In a manner involving optical-density measurement using radiative methods.
+radioencephalographies	Radio-encephalograph-ies	Multiple procedures or instances of radiative brain-wave recording.
+radioencephalographist	Radio-encephalograph-ist	A specialist who performs radiative brain-wave recording.
+radioimmunoprecipitaty	Radio-immunoprecipitat-y	The diagnostic or analytical technique of radiative antigen-antibody precipitation.
+radionephelometrically	Radio-nephelometr-ically	In a manner involving suspended-particle light scattering using radiative methods.
+radiopolarographically	Radio-polarograph-ically	In a manner involving electrochemical current-voltage analysis using radiative methods.
+radiospectrometrically	Radio-spectrometr-ically	In a manner involving wavelength-spectrum analysis using radiative methods.
+radioturbidimetrically	Radio-turbidimetr-ically	In a manner involving solution-cloudiness measurement using radiative methods.
+spectrochromatographic	Spectro-chromatograph-ic	Relating to or characterized by spectral chemical mixture separation.
+spectrocrystallography	Spectro-crystallograph-y	The diagnostic or analytical technique of spectral crystal-structure determination.
+spectroelectrophoresic	Spectro-electrophores-ic	Relating to or characterized by spectral charged-particle migration.
+spectroencephalography	Spectro-encephalograph-y	The diagnostic or analytical technique of spectral brain-wave recording.
+spectrointerferometric	Spectro-interferometr-ic	Relating to or characterized by spectral wave-interference measurement.
+spectrophotometrically	Spectro-photometr-ically	In a manner involving light-intensity measurement using spectral methods.
+spectrorefractometries	Spectro-refractometr-ies	Multiple procedures or instances of spectral refractive-index measurement.
+spectrorefractometrist	Spectro-refractometr-ist	A specialist who performs spectral refractive-index measurement.
+spectrosonographically	Spectro-sonograph-ically	In a manner involving ultrasound imaging using spectral methods.
+spectrotomographically	Spectro-tomograph-ically	In a manner involving cross-sectional imaging using spectral methods.
+spectroviscometrically	Spectro-viscometr-ically	In a manner involving fluid-viscosity measurement using spectral methods.
+stereoangiographically	Stereo-angiograph-ically	In a manner involving blood-vessel imaging using spatial methods.
+stereocalorimetrically	Stereo-calorimetr-ically	In a manner involving heat-transfer measurement using spatial methods.
+stereochromatographies	Stereo-chromatograph-ies	Multiple procedures or instances of spatial chemical mixture separation.
+stereochromatographist	Stereo-chromatograph-ist	A specialist who performs spatial chemical mixture separation.
+stereocolorimetrically	Stereo-colorimetr-ically	In a manner involving color-concentration analysis using spatial methods.
+stereocrystallographic	Stereo-crystallograph-ic	Relating to or characterized by spatial crystal-structure determination.
+stereoelectrophoresies	Stereo-electrophores-ies	Multiple procedures or instances of spatial charged-particle migration.
+stereoelectrophoresist	Stereo-electrophores-ist	A specialist who performs spatial charged-particle migration.
+stereoencephalographic	Stereo-encephalograph-ic	Relating to or characterized by spatial brain-wave recording.
+stereofluorometrically	Stereo-fluorometr-ically	In a manner involving fluorescence measurement using spatial methods.
+stereointerferometries	Stereo-interferometr-ies	Multiple procedures or instances of spatial wave-interference measurement.
+stereointerferometrist	Stereo-interferometr-ist	A specialist who performs spatial wave-interference measurement.
+stereomyelographically	Stereo-myelograph-ically	In a manner involving spinal-canal imaging using spatial methods.
+stereoradiographically	Stereo-radiograph-ically	In a manner involving radiation imaging using spatial methods.
+stereothermometrically	Stereo-thermometr-ically	In a manner involving temperature quantification using spatial methods.
+subchromatographically	Sub-chromatograph-ically	In a manner involving chemical mixture separation using sub-threshold methods.
+subelectrophoresically	Sub-electrophores-ically	In a manner involving charged-particle migration using sub-threshold methods.
+subimmunoprecipitaties	Sub-immunoprecipitat-ies	Multiple procedures or instances of sub-threshold antigen-antibody precipitation.
+subimmunoprecipitatist	Sub-immunoprecipitat-ist	A specialist who performs sub-threshold antigen-antibody precipitation.
+subinterferometrically	Sub-interferometr-ically	In a manner involving wave-interference measurement using sub-threshold methods.
+supercardiographically	Super-cardiograph-ically	In a manner involving heart-rhythm recording using super-resolved methods.
+supercrystallographies	Super-crystallograph-ies	Multiple procedures or instances of super-resolved crystal-structure determination.
+supercrystallographist	Super-crystallograph-ist	A specialist who performs super-resolved crystal-structure determination.
+superdensitometrically	Super-densitometr-ically	In a manner involving optical-density measurement using super-resolved methods.
+superencephalographies	Super-encephalograph-ies	Multiple procedures or instances of super-resolved brain-wave recording.
+superencephalographist	Super-encephalograph-ist	A specialist who performs super-resolved brain-wave recording.
+superimmunoprecipitaty	Super-immunoprecipitat-y	The diagnostic or analytical technique of super-resolved antigen-antibody precipitation.
+supernephelometrically	Super-nephelometr-ically	In a manner involving suspended-particle light scattering using super-resolved methods.
+superpolarographically	Super-polarograph-ically	In a manner involving electrochemical current-voltage analysis using super-resolved methods.
+superspectrometrically	Super-spectrometr-ically	In a manner involving wavelength-spectrum analysis using super-resolved methods.
+superturbidimetrically	Super-turbidimetr-ically	In a manner involving solution-cloudiness measurement using super-resolved methods.
+thermoangiographically	Thermo-angiograph-ically	In a manner involving blood-vessel imaging using thermal methods.
+thermocalorimetrically	Thermo-calorimetr-ically	In a manner involving heat-transfer measurement using thermal methods.
+thermochromatographies	Thermo-chromatograph-ies	Multiple procedures or instances of thermal chemical mixture separation.
+thermochromatographist	Thermo-chromatograph-ist	A specialist who performs thermal chemical mixture separation.
+thermocolorimetrically	Thermo-colorimetr-ically	In a manner involving color-concentration analysis using thermal methods.
+thermocrystallographic	Thermo-crystallograph-ic	Relating to or characterized by thermal crystal-structure determination.
+thermoelectrophoresies	Thermo-electrophores-ies	Multiple procedures or instances of thermal charged-particle migration.
+thermoelectrophoresist	Thermo-electrophores-ist	A specialist who performs thermal charged-particle migration.
+thermoencephalographic	Thermo-encephalograph-ic	Relating to or characterized by thermal brain-wave recording.
+thermofluorometrically	Thermo-fluorometr-ically	In a manner involving fluorescence measurement using thermal methods.
+thermointerferometries	Thermo-interferometr-ies	Multiple procedures or instances of thermal wave-interference measurement.
+thermointerferometrist	Thermo-interferometr-ist	A specialist who performs thermal wave-interference measurement.
+thermomyelographically	Thermo-myelograph-ically	In a manner involving spinal-canal imaging using thermal methods.
+thermoradiographically	Thermo-radiograph-ically	In a manner involving radiation imaging using thermal methods.
+thermothermometrically	Thermo-thermometr-ically	In a manner involving temperature quantification using thermal methods.
+transcardiographically	Trans-cardiograph-ically	In a manner involving heart-rhythm recording using cross-membrane methods.
+transcrystallographies	Trans-crystallograph-ies	Multiple procedures or instances of cross-membrane crystal-structure determination.
+transcrystallographist	Trans-crystallograph-ist	A specialist who performs cross-membrane crystal-structure determination.
+transdensitometrically	Trans-densitometr-ically	In a manner involving optical-density measurement using cross-membrane methods.
+transencephalographies	Trans-encephalograph-ies	Multiple procedures or instances of cross-membrane brain-wave recording.

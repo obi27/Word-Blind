@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+build_env/
+third_party_licenses/
+build/
+dist/
+*.spec
+app.ico
+app_light.ico
+cor_da.tsv.gz
+cor_da_v2.tsv.gz
+cor_da_v2.tsv.gz.core
+
+*.log
+__pycache__/

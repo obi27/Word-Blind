@@ -1,0 +1,20 @@
+DICTIONARY DATA USED IN THIS PROGRAM
+
+Danish: DanNet, version 2026-10-02, Centre for Language Technology, University of Copenhagen and the Society for Danish Language and Literature (DSL).
+  https://wordnet.dk/dannet   Licence: CC BY-SA 4.0  https://creativecommons.org/licenses/by-sa/4.0/
+
+English: Open English WordNet 2025+, (c) The Open English WordNet Team, derived from Princeton WordNet.
+  https://github.com/globalwordnet/english-wordnet
+  Licence: CC BY 4.0  https://creativecommons.org/licenses/by/4.0/  and the WordNet licence in licenses/WordNet-license.txt
+  Adapted by way of the CloudBytes-Academy English Dictionary v2.0.0 (https://github.com/CloudBytes-Academy/English-Dictionary-Open-Source);
+  only its Open English WordNet rows are used. No other dictionary text is included.
+
+Changes: both were converted to a compact text format (words, a few definitions per word, long ones shortened,
+one example each, word forms). The converted Danish file dict_da.txt.gz is shared under CC BY-SA 4.0.
+The converted English file dict_en.txt.gz is shared under CC BY 4.0.
+
+Word forms: COR (COR1) and COR.EXT, Det Centrale Ordregister (ordregister.dk), when the optional word-form file is built.
+Word lists long_words_da.txt and long_words_en.txt were made with AI help and are shared with this project.
+Word frequencies: wordfreq by Robyn Speer (code Apache-2.0, data CC BY-SA 4.0).
+
+The code of this program is GPL v3 or later (see LICENSE). The data above keeps the licences named here.

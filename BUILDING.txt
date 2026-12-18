@@ -1,0 +1,65 @@
+MAKE YOUR EXE (on a Windows 10 or 11 computer)
+
+1. Install Python 3.12 (64-bit) from python.org. Keep the "py launcher" option ticked.
+2. Unzip this whole folder.
+3. Your logos are already in the folder: logo_dark.png and logo_light.png.
+4. Double-click  BUILD EXE.bat  and wait. Internet is needed.
+5. Your program is  dist\WordBlind.exe
+
+TEST IT FIRST: read aloud, dictation, Picture to Read, word suggestions, practice game.
+
+SEND IT TO FRIENDS
+- Send only WordBlind.exe (use a cloud drive link; email usually blocks EXE files).
+- They need Windows, but not Python.
+- They can put the file anywhere. For a desktop icon: right-click the file,
+  "Show more options" (Windows 11), "Send to", "Desktop (create shortcut)".
+- Windows may warn "Windows protected your PC" because the file is not signed.
+  If they got it from you and trust it: "More info", then "Run anyway".
+  School computers may block it; ask the IT department.
+- Their settings are saved in %APPDATA%\DyslexiaAssistant
+
+CHANGED THE CODE OR LOGO? Run BUILD EXE.bat again.
+
+NEW PACKAGES
+The build also installs pypdf (PDF reading, BSD) and uiautomation (Windows UI Automation, Apache-2.0, with comtypes).
+Running from source installs them by itself. Without them the program still works: PDF reading says it needs pypdf,
+and the text cursor and selected text are found the older way.
+
+DICTATION MODELS
+Settings > Typing and reading > Dictation model. Base is built in the sense that it is downloaded on first use (about 150 MB).
+Small (480 MB), Medium (1.5 GB) and Large turbo (1.6 GB) are downloaded once when chosen, then work offline.
+They are not part of the EXE. If a chosen model is missing while "Offline only" is on, Base is used instead.
+A graphics card is used automatically if the CUDA libraries are installed.
+
+LOG FILE
+%APPDATA%\DyslexiaAssistant\dyslexia_assistant.log  (rotating, 3 backups of 0.5 MB). Look here first if a hotkey,
+picture reading or the grammar check does nothing.
+
+WORD LISTS
+- The build downloads two word lists from the official Danish Central Word Register (ordregister.dk): COR.EXT (CC0)
+  and COR (no licence name is given; the register says it is "free, openly accessible and open for any use", and asks
+  to be credited, see CREDITS.md). Both go into the EXE.
+  Look for the line "Saved ... Danish word entries ... from COR.EXT" in the build window.
+- COR has words and their forms, not explanations. Explanations come from DanNet and your own lists.
+
+WORD SUGGESTIONS
+Choose on the first-start screen (step 3) or in Settings:
+- Beside my typing: the list pops up next to the text cursor. Esc hides it.
+  In a program that does not tell Windows where the cursor is, it appears near the mouse pointer.
+- Side panel: a list you drag where you want. Open it with the Words button.
+
+DANISH TEXT FROM PICTURES
+Add Dansk under Windows language settings so that æ, ø and å are read properly.
+
+LOGOS
+The black logo is used for the EXE, desktop shortcut and taskbar.
+The blue logo is used on the floating toolbar in dark mode, the white one in light mode.
+
+BUILT-IN DICTIONARIES (keep dict_da.txt.gz and dict_en.txt.gz in this folder)
+See CREDITS.md and LICENSE. Send both if you share the program.
+BUILD EXE.bat also runs collect_licenses.py, which copies the licence text of every bundled library into
+the EXE (folder third_party_licenses). Do not delete that step: most licences require the text to travel with the program.
+
+LONG-WORD LISTS (long_words_da.txt and long_words_en.txt)
+One word per line: word, TAB, word parts, TAB, explanation. Parts and explanation are optional.
+Save as UTF-8, then build the EXE again.
