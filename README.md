@@ -4,9 +4,7 @@ A free, open-source reading and writing helper for people with dyslexia, in **Da
 
 [Dansk](#dansk) · [Credits](CREDITS.md) · [Licence](LICENSE)
 
-
-https://github.com/user-attachments/assets/edfbdcec-7a83-465a-b130-e9c8db53ec48
-
+https://github.com/user-attachments/assets/a776ecfd-2e6c-43d6-b508-040d1f13cd9d
 
 **New in this version**
 - Word Blind is the new name (the Danish word ordblind, word for word). The settings folder keeps its old name so nobody loses settings. The built program adds itself to the Start menu once (Settings > Other settings > Start-up turns it off).
