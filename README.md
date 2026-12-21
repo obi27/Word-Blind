@@ -1,4 +1,5 @@
 # Word Blind
+<img width="1024" height="1024" alt="logo_light" src="https://github.com/user-attachments/assets/19bfd039-6126-44cc-8e58-d26c06b7295d" />
 
 A free, open-source reading and writing helper for people with dyslexia, in **Danish and English**.
 
@@ -147,3 +148,5 @@ så æ, ø og å læses bedre fra billeder. Brug ikke onlinefunktionerne til fø
 ### Om projektet
 Koden og listerne med lange ord er lavet med hjælp fra AI og kan indeholde fejl.
 Appen er et hjælpemiddel, ikke et medicinsk eller diagnostisk værktøj.
+
+<img width="6912" height="3456" alt="Din afsnitstekst" src="https://github.com/user-attachments/assets/8a1218fa-2fff-4bde-92b3-f6c653a6a45f" />
