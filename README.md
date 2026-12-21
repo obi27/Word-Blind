@@ -36,7 +36,7 @@ https://github.com/user-attachments/assets/a776ecfd-2e6c-43d6-b508-040d1f13cd9d
 - First start: a "Make it yours" step in the setup lets you change the most useful options on the spot, with a button to open all settings
 
 ## Smart helper (optional)
-Turn it on in Settings > Notepad > Smart helper. The model file is not part of this project and keeps its own licence: check it on the model's own page before you use or share it. **Check the licence of every model before you use or share it** (some models do not allow commercial use or sharing). Word Blind does not include, review or take responsibility for any model. After the download the helper runs fully on your computer. The model is unloaded after 10 idle minutes.
+Turn it on in Settings > Notepad > Smart helper. The model file is not part of this project and keeps its own licence: check it on the model's own page before you use or share it. **Check the licence of every model before you use or share it** (some models do not allow commercial use or sharing). Word Blind does not include, review or take responsibility for any model. After the download the helper runs fully on your computer. The model is unloaded after 10 idle minutes. You can find some models here: https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF/tree/main
 
 ## Run it (Windows 10 or 11)
 Double-click `BUILD EXE.bat` to make `dist\WordBlind.exe`. See [BUILDING.txt](BUILDING.txt).
