@@ -1,5 +1,5 @@
 # Word Blind
-<img width="1024" height="1024" alt="logo_light" src="https://github.com/user-attachments/assets/19bfd039-6126-44cc-8e58-d26c06b7295d" />
+<img width="400" height="400" alt="8 Logo" src="https://github.com/user-attachments/assets/9639878a-aa22-4fdb-ba6b-57511cfc7eef" />
 
 A free, open-source reading and writing helper for people with dyslexia, in **Danish and English**.
 
